@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ArcGIS SDK assets copied from node_modules by scripts/copy-arcgis-assets.mjs
+public/arcgis-assets/
+# Reference values written by pipeline/make_web_fixtures.py
+test/fixtures/
+
+# Local settings with the ArcGIS API key (see .env.example)
+.env
+.env.local

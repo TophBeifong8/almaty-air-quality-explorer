@@ -1,0 +1,45 @@
+{
+  "name": "almaty-air-quality-explorer-web",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Almaty Air Quality Explorer: ground PM2.5, terrain and satellite NO2 in Almaty, winter 2024/25",
+  "author": "Gaukhar Tashibayeva",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "copy-assets": "node scripts/copy-arcgis-assets.mjs",
+    "predev": "npm run copy-assets",
+    "dev": "vite",
+    "prebuild": "npm run copy-assets",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -b",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "@arcgis/core": "5.2.12",
+    "@arcgis/map-components": "5.2.12",
+    "@esri/calcite-components": "5.2.2",
+    "@fontsource-variable/newsreader": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "chart.js": "4.6.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "8.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "oxlint": "1.96.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

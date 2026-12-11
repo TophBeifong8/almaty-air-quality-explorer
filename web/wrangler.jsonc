@@ -1,0 +1,10 @@
+// Cloudflare Workers static site. Unknown paths such as /findings get index.html,
+// so the app's routes work when opened directly or reloaded.
+{
+  "name": "almaty-air-quality-explorer",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

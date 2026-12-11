@@ -1,0 +1,818 @@
+{
+  "dataset_version": "m1-winter2024_25-v1.0.0",
+  "period": {
+    "start_utc": "2024-12-01T00:00:00Z",
+    "end_utc_exclusive": "2025-03-01T00:00:00Z",
+    "hours": 2160,
+    "interval_rule": "half-open [start, end), UTC"
+  },
+  "thresholds": {
+    "season_min_valid_hours": 1512,
+    "coverage_fraction": 0.7,
+    "daily_min_valid_hours": 17,
+    "flat_run_hours": [
+      24,
+      48,
+      72
+    ],
+    "flat_run_rule": "exact equal finite values in consecutive hours; a missing hour or change ends a run; no rounding",
+    "two_criteria_note": "Seasonal inclusion uses the full winter; any sub-period uses its own 70% local coverage."
+  },
+  "default_scenario": "flat_ge_24h",
+  "input_validation": {
+    "rows": 62640,
+    "rows_outside_period_dropped": 0,
+    "negative_values_quarantined": [],
+    "stations_without_observations": []
+  },
+  "upstream_station_exclusions": [
+    {
+      "station_id": "2819078",
+      "name": "Shkola-Gimnaziya 152",
+      "reason": "inconsistent with network (Spearman rho vs network median 0.053 < 0.2)"
+    },
+    {
+      "station_id": "3124030",
+      "name": "Ippodrom",
+      "reason": "inconsistent with network (Spearman rho vs network median 0.070 < 0.2)"
+    },
+    {
+      "station_id": "3126921",
+      "name": "School 186",
+      "reason": "inconsistent with network (Spearman rho vs network median 0.085 < 0.2)"
+    },
+    {
+      "station_id": "2812831",
+      "name": "Road, Almaty Industrial Zone",
+      "reason": "dead sensor (SD ~ 0)"
+    }
+  ],
+  "scenarios": {
+    "baseline": {
+      "stations": 29,
+      "flagged_hours": 0,
+      "retained_valid_hours": 62640,
+      "spearman_elevation_vs_median": {
+        "rho": -0.6847290640394087,
+        "p_value": 4.1827521051014405e-05,
+        "n": 29
+      },
+      "kruskal_wallis_zone": {
+        "H": 15.350246305418707,
+        "p_value": 0.017700699330537504,
+        "zones": 7
+      },
+      "station_ids": [
+        "2812561",
+        "2812563",
+        "2812565",
+        "2812576",
+        "2812620",
+        "2812632",
+        "2812635",
+        "2812649",
+        "2812651",
+        "2812687",
+        "2812689",
+        "2812690",
+        "2812716",
+        "2812717",
+        "2812718",
+        "2812726",
+        "2812749",
+        "2812751",
+        "2812753",
+        "2812756",
+        "2812769",
+        "2812775",
+        "2812784",
+        "2812792",
+        "2812809",
+        "2812821",
+        "2812826",
+        "2812833",
+        "2819013"
+      ]
+    },
+    "flat_ge_24h": {
+      "stations": 29,
+      "flagged_hours": 725,
+      "retained_valid_hours": 61915,
+      "spearman_elevation_vs_median": {
+        "rho": -0.6738916256157633,
+        "p_value": 6.135158527387855e-05,
+        "n": 29
+      },
+      "kruskal_wallis_zone": {
+        "H": 14.946798029556646,
+        "p_value": 0.020674567231850943,
+        "zones": 7
+      },
+      "station_ids": [
+        "2812561",
+        "2812563",
+        "2812565",
+        "2812576",
+        "2812620",
+        "2812632",
+        "2812635",
+        "2812649",
+        "2812651",
+        "2812687",
+        "2812689",
+        "2812690",
+        "2812716",
+        "2812717",
+        "2812718",
+        "2812726",
+        "2812749",
+        "2812751",
+        "2812753",
+        "2812756",
+        "2812769",
+        "2812775",
+        "2812784",
+        "2812792",
+        "2812809",
+        "2812821",
+        "2812826",
+        "2812833",
+        "2819013"
+      ]
+    },
+    "flat_ge_48h": {
+      "stations": 29,
+      "flagged_hours": 468,
+      "retained_valid_hours": 62172,
+      "spearman_elevation_vs_median": {
+        "rho": -0.6719211822660096,
+        "p_value": 6.566696993716973e-05,
+        "n": 29
+      },
+      "kruskal_wallis_zone": {
+        "H": 14.845977011494242,
+        "p_value": 0.0214890961647219,
+        "zones": 7
+      },
+      "station_ids": [
+        "2812561",
+        "2812563",
+        "2812565",
+        "2812576",
+        "2812620",
+        "2812632",
+        "2812635",
+        "2812649",
+        "2812651",
+        "2812687",
+        "2812689",
+        "2812690",
+        "2812716",
+        "2812717",
+        "2812718",
+        "2812726",
+        "2812749",
+        "2812751",
+        "2812753",
+        "2812756",
+        "2812769",
+        "2812775",
+        "2812784",
+        "2812792",
+        "2812809",
+        "2812821",
+        "2812826",
+        "2812833",
+        "2819013"
+      ]
+    },
+    "flat_ge_72h": {
+      "stations": 29,
+      "flagged_hours": 130,
+      "retained_valid_hours": 62510,
+      "spearman_elevation_vs_median": {
+        "rho": -0.6857142857142855,
+        "p_value": 4.036391295121358e-05,
+        "n": 29
+      },
+      "kruskal_wallis_zone": {
+        "H": 15.350246305418707,
+        "p_value": 0.017700699330537504,
+        "zones": 7
+      },
+      "station_ids": [
+        "2812561",
+        "2812563",
+        "2812565",
+        "2812576",
+        "2812620",
+        "2812632",
+        "2812635",
+        "2812649",
+        "2812651",
+        "2812687",
+        "2812689",
+        "2812690",
+        "2812716",
+        "2812717",
+        "2812718",
+        "2812726",
+        "2812749",
+        "2812751",
+        "2812753",
+        "2812756",
+        "2812769",
+        "2812775",
+        "2812784",
+        "2812792",
+        "2812809",
+        "2812821",
+        "2812826",
+        "2812833",
+        "2819013"
+      ]
+    }
+  },
+  "archive_comparison": {
+    "baseline": {
+      "archive_row": "unmasked_coverage_70pct",
+      "stations": {
+        "recomputed": 29,
+        "archive": 29,
+        "match": true
+      },
+      "flagged_hours": {
+        "recomputed": 0,
+        "archive": 0,
+        "match": true
+      },
+      "spearman_rho": {
+        "recomputed": -0.6847290640394087,
+        "archive": -0.6847290640394087,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "spearman_p": {
+        "recomputed": 4.1827521051014405e-05,
+        "archive": 4.1827521051014405e-05,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_H": {
+        "recomputed": 15.350246305418707,
+        "archive": 15.350246305418707,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_p": {
+        "recomputed": 0.017700699330537504,
+        "archive": 0.017700699330537504,
+        "abs_diff": 0.0,
+        "match": true
+      }
+    },
+    "flat_ge_24h": {
+      "archive_row": "flat_ge_24h_coverage_70pct",
+      "stations": {
+        "recomputed": 29,
+        "archive": 29,
+        "match": true
+      },
+      "flagged_hours": {
+        "recomputed": 725,
+        "archive": 725,
+        "match": true
+      },
+      "spearman_rho": {
+        "recomputed": -0.6738916256157633,
+        "archive": -0.6738916256157633,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "spearman_p": {
+        "recomputed": 6.135158527387855e-05,
+        "archive": 6.135158527387855e-05,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_H": {
+        "recomputed": 14.946798029556646,
+        "archive": 14.946798029556646,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_p": {
+        "recomputed": 0.020674567231850943,
+        "archive": 0.020674567231850943,
+        "abs_diff": 0.0,
+        "match": true
+      }
+    },
+    "flat_ge_48h": {
+      "archive_row": "flat_ge_48h_coverage_70pct",
+      "stations": {
+        "recomputed": 29,
+        "archive": 29,
+        "match": true
+      },
+      "flagged_hours": {
+        "recomputed": 468,
+        "archive": 468,
+        "match": true
+      },
+      "spearman_rho": {
+        "recomputed": -0.6719211822660096,
+        "archive": -0.6719211822660096,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "spearman_p": {
+        "recomputed": 6.566696993716973e-05,
+        "archive": 6.566696993716973e-05,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_H": {
+        "recomputed": 14.845977011494242,
+        "archive": 14.845977011494242,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_p": {
+        "recomputed": 0.0214890961647219,
+        "archive": 0.0214890961647219,
+        "abs_diff": 0.0,
+        "match": true
+      }
+    },
+    "flat_ge_72h": {
+      "archive_row": "flat_ge_72h_coverage_70pct",
+      "stations": {
+        "recomputed": 29,
+        "archive": 29,
+        "match": true
+      },
+      "flagged_hours": {
+        "recomputed": 130,
+        "archive": 130,
+        "match": true
+      },
+      "spearman_rho": {
+        "recomputed": -0.6857142857142855,
+        "archive": -0.6857142857142855,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "spearman_p": {
+        "recomputed": 4.036391295121358e-05,
+        "archive": 4.036391295121358e-05,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_H": {
+        "recomputed": 15.350246305418707,
+        "archive": 15.350246305418707,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_p": {
+        "recomputed": 0.017700699330537504,
+        "archive": 0.017700699330537504,
+        "abs_diff": 0.0,
+        "match": true
+      }
+    }
+  },
+  "default_scenario_matches_archive_final_csv": true,
+  "flat_runs": {
+    "flat_ge_24h": {
+      "2812561": [],
+      "2812563": [],
+      "2812565": [],
+      "2812576": [],
+      "2812620": [
+        {
+          "start_utc": "2025-01-11T23:00:00Z",
+          "end_utc_exclusive": "2025-01-14T12:00:00Z",
+          "length_hours": 61,
+          "constant_pm25": 1.059090909090909
+        }
+      ],
+      "2812632": [],
+      "2812635": [
+        {
+          "start_utc": "2025-02-11T12:00:00Z",
+          "end_utc_exclusive": "2025-02-13T04:00:00Z",
+          "length_hours": 40,
+          "constant_pm25": 94.70537037037036
+        }
+      ],
+      "2812649": [],
+      "2812651": [],
+      "2812687": [],
+      "2812689": [],
+      "2812690": [
+        {
+          "start_utc": "2025-01-12T04:00:00Z",
+          "end_utc_exclusive": "2025-01-14T10:00:00Z",
+          "length_hours": 54,
+          "constant_pm25": 8.179661016949153
+        }
+      ],
+      "2812716": [],
+      "2812717": [
+        {
+          "start_utc": "2025-01-12T04:00:00Z",
+          "end_utc_exclusive": "2025-01-14T10:00:00Z",
+          "length_hours": 54,
+          "constant_pm25": 26.610169491525426
+        }
+      ],
+      "2812718": [],
+      "2812726": [],
+      "2812749": [],
+      "2812751": [],
+      "2812753": [],
+      "2812756": [
+        {
+          "start_utc": "2024-12-15T13:00:00Z",
+          "end_utc_exclusive": "2024-12-17T06:00:00Z",
+          "length_hours": 41,
+          "constant_pm25": 0.0
+        },
+        {
+          "start_utc": "2024-12-20T06:00:00Z",
+          "end_utc_exclusive": "2024-12-21T10:00:00Z",
+          "length_hours": 28,
+          "constant_pm25": 0.0
+        },
+        {
+          "start_utc": "2025-01-07T20:00:00Z",
+          "end_utc_exclusive": "2025-01-09T05:00:00Z",
+          "length_hours": 33,
+          "constant_pm25": 0.0
+        },
+        {
+          "start_utc": "2025-01-21T23:00:00Z",
+          "end_utc_exclusive": "2025-01-24T06:00:00Z",
+          "length_hours": 55,
+          "constant_pm25": 0.0
+        },
+        {
+          "start_utc": "2025-02-26T06:00:00Z",
+          "end_utc_exclusive": "2025-02-27T06:00:00Z",
+          "length_hours": 24,
+          "constant_pm25": 0.0
+        }
+      ],
+      "2812769": [],
+      "2812775": [],
+      "2812784": [],
+      "2812792": [
+        {
+          "start_utc": "2025-01-11T22:00:00Z",
+          "end_utc_exclusive": "2025-01-14T09:00:00Z",
+          "length_hours": 59,
+          "constant_pm25": 270.88015625
+        },
+        {
+          "start_utc": "2025-02-06T09:00:00Z",
+          "end_utc_exclusive": "2025-02-07T12:00:00Z",
+          "length_hours": 27,
+          "constant_pm25": 153.71656249999998
+        }
+      ],
+      "2812809": [],
+      "2812821": [
+        {
+          "start_utc": "2025-02-23T14:00:00Z",
+          "end_utc_exclusive": "2025-03-01T00:00:00Z",
+          "length_hours": 130,
+          "constant_pm25": 56.457744107744105
+        }
+      ],
+      "2812826": [],
+      "2812833": [],
+      "2819013": [
+        {
+          "start_utc": "2025-01-04T22:00:00Z",
+          "end_utc_exclusive": "2025-01-06T06:00:00Z",
+          "length_hours": 32,
+          "constant_pm25": 12.560360360360361
+        },
+        {
+          "start_utc": "2025-01-21T21:00:00Z",
+          "end_utc_exclusive": "2025-01-24T04:00:00Z",
+          "length_hours": 55,
+          "constant_pm25": 11.018333333333333
+        },
+        {
+          "start_utc": "2025-02-25T23:00:00Z",
+          "end_utc_exclusive": "2025-02-27T07:00:00Z",
+          "length_hours": 32,
+          "constant_pm25": 27.240675675675675
+        }
+      ]
+    },
+    "flat_ge_48h": {
+      "2812561": [],
+      "2812563": [],
+      "2812565": [],
+      "2812576": [],
+      "2812620": [
+        {
+          "start_utc": "2025-01-11T23:00:00Z",
+          "end_utc_exclusive": "2025-01-14T12:00:00Z",
+          "length_hours": 61,
+          "constant_pm25": 1.059090909090909
+        }
+      ],
+      "2812632": [],
+      "2812635": [],
+      "2812649": [],
+      "2812651": [],
+      "2812687": [],
+      "2812689": [],
+      "2812690": [
+        {
+          "start_utc": "2025-01-12T04:00:00Z",
+          "end_utc_exclusive": "2025-01-14T10:00:00Z",
+          "length_hours": 54,
+          "constant_pm25": 8.179661016949153
+        }
+      ],
+      "2812716": [],
+      "2812717": [
+        {
+          "start_utc": "2025-01-12T04:00:00Z",
+          "end_utc_exclusive": "2025-01-14T10:00:00Z",
+          "length_hours": 54,
+          "constant_pm25": 26.610169491525426
+        }
+      ],
+      "2812718": [],
+      "2812726": [],
+      "2812749": [],
+      "2812751": [],
+      "2812753": [],
+      "2812756": [
+        {
+          "start_utc": "2025-01-21T23:00:00Z",
+          "end_utc_exclusive": "2025-01-24T06:00:00Z",
+          "length_hours": 55,
+          "constant_pm25": 0.0
+        }
+      ],
+      "2812769": [],
+      "2812775": [],
+      "2812784": [],
+      "2812792": [
+        {
+          "start_utc": "2025-01-11T22:00:00Z",
+          "end_utc_exclusive": "2025-01-14T09:00:00Z",
+          "length_hours": 59,
+          "constant_pm25": 270.88015625
+        }
+      ],
+      "2812809": [],
+      "2812821": [
+        {
+          "start_utc": "2025-02-23T14:00:00Z",
+          "end_utc_exclusive": "2025-03-01T00:00:00Z",
+          "length_hours": 130,
+          "constant_pm25": 56.457744107744105
+        }
+      ],
+      "2812826": [],
+      "2812833": [],
+      "2819013": [
+        {
+          "start_utc": "2025-01-21T21:00:00Z",
+          "end_utc_exclusive": "2025-01-24T04:00:00Z",
+          "length_hours": 55,
+          "constant_pm25": 11.018333333333333
+        }
+      ]
+    },
+    "flat_ge_72h": {
+      "2812561": [],
+      "2812563": [],
+      "2812565": [],
+      "2812576": [],
+      "2812620": [],
+      "2812632": [],
+      "2812635": [],
+      "2812649": [],
+      "2812651": [],
+      "2812687": [],
+      "2812689": [],
+      "2812690": [],
+      "2812716": [],
+      "2812717": [],
+      "2812718": [],
+      "2812726": [],
+      "2812749": [],
+      "2812751": [],
+      "2812753": [],
+      "2812756": [],
+      "2812769": [],
+      "2812775": [],
+      "2812784": [],
+      "2812792": [],
+      "2812809": [],
+      "2812821": [
+        {
+          "start_utc": "2025-02-23T14:00:00Z",
+          "end_utc_exclusive": "2025-03-01T00:00:00Z",
+          "length_hours": 130,
+          "constant_pm25": 56.457744107744105
+        }
+      ],
+      "2812826": [],
+      "2812833": [],
+      "2819013": []
+    }
+  },
+  "station_coverage": {
+    "2812561": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812563": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812565": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812576": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812620": {
+      "baseline": 2160,
+      "flat_ge_24h": 2099,
+      "flat_ge_48h": 2099,
+      "flat_ge_72h": 2160
+    },
+    "2812632": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812635": {
+      "baseline": 2160,
+      "flat_ge_24h": 2120,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812649": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812651": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812687": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812689": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812690": {
+      "baseline": 2160,
+      "flat_ge_24h": 2106,
+      "flat_ge_48h": 2106,
+      "flat_ge_72h": 2160
+    },
+    "2812716": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812717": {
+      "baseline": 2160,
+      "flat_ge_24h": 2106,
+      "flat_ge_48h": 2106,
+      "flat_ge_72h": 2160
+    },
+    "2812718": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812726": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812749": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812751": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812753": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812756": {
+      "baseline": 2160,
+      "flat_ge_24h": 1979,
+      "flat_ge_48h": 2105,
+      "flat_ge_72h": 2160
+    },
+    "2812769": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812775": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812784": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812792": {
+      "baseline": 2160,
+      "flat_ge_24h": 2074,
+      "flat_ge_48h": 2101,
+      "flat_ge_72h": 2160
+    },
+    "2812809": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812821": {
+      "baseline": 2160,
+      "flat_ge_24h": 2030,
+      "flat_ge_48h": 2030,
+      "flat_ge_72h": 2030
+    },
+    "2812826": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2812833": {
+      "baseline": 2160,
+      "flat_ge_24h": 2160,
+      "flat_ge_48h": 2160,
+      "flat_ge_72h": 2160
+    },
+    "2819013": {
+      "baseline": 2160,
+      "flat_ge_24h": 2041,
+      "flat_ge_48h": 2105,
+      "flat_ge_72h": 2160
+    }
+  },
+  "findings": [
+    "City boundary extends beyond the DEM (boundary bbox [76.7382775, 43.0328438, 77.1667539, 43.4036849], DEM south edge 43.0501); hillshade does not cover the southern tip of the city.",
+    "Clarity relative humidity column is empty: no humidity correction possible; absolute values are indicative, station-to-station comparison is valid.",
+    "Archive script 16 uses a 1500-hour threshold, not 70% (1512). This pipeline uses 1512; lowest station has 1979 valid hours, so the set is unchanged.",
+    "The sensor network had 33 stations; the final set has 29. Excluded upstream by archive step 04: Shkola-Gimnaziya 152, Ippodrom, School 186, Road, Almaty Industrial Zone."
+  ]
+}

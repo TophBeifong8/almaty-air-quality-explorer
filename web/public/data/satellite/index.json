@@ -1,0 +1,228 @@
+{
+  "status": "ok",
+  "caveats": [
+    "TROPOMI processor versions differ between seasons (Winter 2024/25 2.8.0; Summer 2024 2.6.0); part of the seasonal difference may come from the retrieval algorithm."
+  ],
+  "generated_utc": "2026-12-07T11:59:49Z",
+  "collection": "COPERNICUS/S5P/OFFL/L3_NO2",
+  "band": "tropospheric_NO2_column_number_density",
+  "units": "mol/m^2",
+  "display_units": "umol/m^2 (1 mol/m^2 = 1e6 umol/m^2)",
+  "quantity": "Tropospheric vertical column of NO2: total amount in the air above a pixel, not the concentration at ground level.",
+  "method": {
+    "composite": "Per-pixel mean of all OFFL L3 orbit images in the period. The observation count is the number of orbits with a valid retrieval in the pixel, so two orbits on one day count twice.",
+    "image_count_note": "image_count counts every orbit image whose footprint touches the export box; L3 orbit images cover a whole hemisphere, so most of them have no valid pixel over Almaty. Use obs_count for data availability.",
+    "quality_filter": "Catalog pre-filter only (qa_value >= 0.75). No extra masking.",
+    "negative_values": "Kept. Pixels below the catalog outlier hint are counted, not removed.",
+    "outlier_hint_mol_m2": -0.001,
+    "study_area_mean": "Area-weighted: pixel fraction inside the boundary x cos(latitude).",
+    "coverage_fraction": "Share of the study area (by area) with at least one observation."
+  },
+  "grid": {
+    "crs": "EPSG:4326",
+    "pixel_deg": 0.01,
+    "approx_pixel_m": 1113.2,
+    "width": 54,
+    "height": 48,
+    "transform": [
+      0.01,
+      0.0,
+      76.68,
+      0.0,
+      -0.01,
+      43.46
+    ],
+    "bounds_lonlat": {
+      "west": 76.68,
+      "south": 42.980000000000004,
+      "east": 77.22000000000001,
+      "north": 43.46
+    },
+    "nodata": -9999
+  },
+  "display": {
+    "crs": "EPSG:3857",
+    "extent": {
+      "xmin": 8535978.554028219,
+      "ymin": 5308928.138299992,
+      "xmax": 8596091.079056587,
+      "ymax": 5382252.709640508,
+      "spatialReference": {
+        "wkid": 3857
+      }
+    },
+    "extent_lonlat": {
+      "west": 76.68,
+      "south": 42.98,
+      "east": 77.22000000000001,
+      "north": 43.459999999999994
+    },
+    "resampling": "nearest, 8 display pixels per source pixel",
+    "range_mol_m2": [
+      1.5e-05,
+      0.000605
+    ],
+    "range_umol_m2": [
+      15.0,
+      605.0
+    ],
+    "range_rule": "percentiles [2, 98] of pooled study-area pixels of all periods, rounded outwards to 5 umol/m^2",
+    "palette": [
+      "#000004",
+      "#3b0f70",
+      "#8c2981",
+      "#de4968",
+      "#fe9f6d",
+      "#fcfdbf"
+    ],
+    "coverage_palette": [
+      "#deebf7",
+      "#9ecae1",
+      "#3182bd",
+      "#08519c"
+    ],
+    "coverage_range": [
+      1,
+      104
+    ],
+    "coverage_zero_color": "rgba(160,160,160,0.63)",
+    "note": "PNG colors are for display only; read numbers from no2.tif."
+  },
+  "periods": [
+    {
+      "id": "winter_2024_25",
+      "label": "Winter 2024/25",
+      "start_utc": "2024-12-01T00:00:00Z",
+      "end_utc_exclusive": "2025-03-01T00:00:00Z",
+      "image_count": 1275,
+      "day_count": 90,
+      "source_rows_south_up": true,
+      "processor_versions": [
+        "2.8.0"
+      ],
+      "earth_engine_run_utc": "2026-12-06T10:24:31.647Z",
+      "study_area": {
+        "pixels_in_area": 916,
+        "valid_pixels": 916,
+        "coverage_fraction": 1.0,
+        "area_weighted_mean_mol_m2": 0.0003428678798657544,
+        "area_weighted_mean_umol_m2": 342.8678798657544,
+        "pixel_min_mol_m2": 8.935474397731014e-06,
+        "pixel_max_mol_m2": 0.0006377978133969009,
+        "negative_pixels": 0,
+        "pixels_below_outlier_threshold": 0,
+        "obs_count_min": 33,
+        "obs_count_median": 65.0,
+        "obs_count_max": 91
+      },
+      "display_values_outside_range": {
+        "below": 30,
+        "above": 29
+      },
+      "files": [
+        {
+          "path": "winter_2024_25/display.png",
+          "bytes": 7241,
+          "sha256": "be99ccf1c919d0366c3ee13ae346fdef804d75d10b3881d0ddf1a67394480a03"
+        },
+        {
+          "path": "winter_2024_25/display.pgw",
+          "bytes": 83,
+          "sha256": "9f81c524d903a128c708cbfa197685beaba8d1dfbb110d2a3e1091d8d42964e8"
+        },
+        {
+          "path": "winter_2024_25/coverage.png",
+          "bytes": 5480,
+          "sha256": "b322cc8fc3449f6bc39b5d16985cc626ff18b38308bf9e36f249cf5c58eb1dab"
+        },
+        {
+          "path": "winter_2024_25/coverage.pgw",
+          "bytes": 83,
+          "sha256": "9f81c524d903a128c708cbfa197685beaba8d1dfbb110d2a3e1091d8d42964e8"
+        },
+        {
+          "path": "winter_2024_25/no2.tif",
+          "bytes": 15103,
+          "sha256": "55a31dd581edeca7cd38b8ef237e0825f26629a3d212bca504de827bb2432629"
+        },
+        {
+          "path": "winter_2024_25/count.tif",
+          "bytes": 4458,
+          "sha256": "b5b9a7be85383abc24137e2802495307637e03a77379948d96d97a7fbdcc9f55"
+        }
+      ]
+    },
+    {
+      "id": "summer_2024",
+      "label": "Summer 2024",
+      "start_utc": "2024-06-01T00:00:00Z",
+      "end_utc_exclusive": "2024-09-01T00:00:00Z",
+      "image_count": 1300,
+      "day_count": 92,
+      "source_rows_south_up": true,
+      "processor_versions": [
+        "2.6.0"
+      ],
+      "earth_engine_run_utc": "2026-12-06T10:24:33.828Z",
+      "study_area": {
+        "pixels_in_area": 916,
+        "valid_pixels": 916,
+        "coverage_fraction": 1.0,
+        "area_weighted_mean_mol_m2": 8.48339760197261e-05,
+        "area_weighted_mean_umol_m2": 84.83397601972611,
+        "pixel_min_mol_m2": 1.9714778318302706e-05,
+        "pixel_max_mol_m2": 0.00014951494813431054,
+        "negative_pixels": 0,
+        "pixels_below_outlier_threshold": 0,
+        "obs_count_min": 32,
+        "obs_count_median": 91.0,
+        "obs_count_max": 104
+      },
+      "display_values_outside_range": {
+        "below": 0,
+        "above": 0
+      },
+      "files": [
+        {
+          "path": "summer_2024/display.png",
+          "bytes": 4816,
+          "sha256": "dd1102988ff24c41e047d22b13272a18d7fca55e15abc7a3d348341e4ab5b791"
+        },
+        {
+          "path": "summer_2024/display.pgw",
+          "bytes": 83,
+          "sha256": "9f81c524d903a128c708cbfa197685beaba8d1dfbb110d2a3e1091d8d42964e8"
+        },
+        {
+          "path": "summer_2024/coverage.png",
+          "bytes": 5438,
+          "sha256": "a992cfb1539d62e916faed4a9c4fe348ca61abb800ddcbb3f67c28aa506a5fc4"
+        },
+        {
+          "path": "summer_2024/coverage.pgw",
+          "bytes": 83,
+          "sha256": "9f81c524d903a128c708cbfa197685beaba8d1dfbb110d2a3e1091d8d42964e8"
+        },
+        {
+          "path": "summer_2024/no2.tif",
+          "bytes": 14837,
+          "sha256": "da2de51fa48090536db430a10b4c8e460272ccb4c7014235903221690117f286"
+        },
+        {
+          "path": "summer_2024/count.tif",
+          "bytes": 4400,
+          "sha256": "80853b2e79f69e47dff8f91144099dae7242344c809a2ecc8c0cf10820304709"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Copernicus Sentinel-5P TROPOMI, OFFL L3 NO2 (Google Earth Engine)",
+    "links": [
+      "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_NO2",
+      "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice"
+    ],
+    "attribution": "Contains modified Copernicus Sentinel data (2024-2025), processed with Google Earth Engine",
+    "script": "gee/sentinel5p_no2.js"
+  }
+}

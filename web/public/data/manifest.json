@@ -1,0 +1,266 @@
+{
+  "dataset_version": "m1-winter2024_25-v1.0.0",
+  "generated_utc": "2026-12-07T10:38:16Z",
+  "status": "ok",
+  "time": {
+    "zone": "UTC",
+    "format": "ISO 8601",
+    "start_utc": "2024-12-01T00:00:00Z",
+    "end_utc_exclusive": "2025-03-01T00:00:00Z",
+    "hours": 2160,
+    "interval_rule": "half-open [start, end), UTC"
+  },
+  "crs": {
+    "vector": "EPSG:4326, [longitude, latitude]",
+    "hillshade": "EPSG:3857",
+    "source_dem": "EPSG:4326"
+  },
+  "files": [
+    {
+      "path": "boundary.geojson",
+      "bytes": 37331,
+      "sha256": "1a8b8babcccc659f981fa40332929ccd46fca318861b1110d71fdb35938cd997"
+    },
+    {
+      "path": "findings/elevation-regression.json",
+      "bytes": 5844,
+      "sha256": "b1366fcef60fda329e246a6f6fe4e48cd22673f2dfe11b92e4f77f86595f3c90"
+    },
+    {
+      "path": "pm25/baseline-summary.json",
+      "bytes": 11539,
+      "sha256": "385fa60c711f5b09eb102d82f439bca6897e1f1cc644d76d019657b88473127d"
+    },
+    {
+      "path": "pm25/hourly.json",
+      "bytes": 862925,
+      "sha256": "5cd89d2486c09ed7c8cf5f548c764fb8cea5a8fb8d28a1472e430e6769d00ae1"
+    },
+    {
+      "path": "pm25/qc-summary.json",
+      "bytes": 20152,
+      "sha256": "4104ec1a5d4e6cd20253bcb9d0f1c7a6ca32075d04d64303efbd7ada0bc410b4"
+    },
+    {
+      "path": "satellite/index.json",
+      "bytes": 7494,
+      "sha256": "4dfaaa38dd02d8a11e287b3c3076bc5c2b63eb67bf33e57883564fad58c3ff2b"
+    },
+    {
+      "path": "satellite/summer_2024/count.tif",
+      "bytes": 10425,
+      "sha256": "ec585ef08772cf597d0fc8095539ccebd1d05537ba32be903c9791b3660d2789"
+    },
+    {
+      "path": "satellite/summer_2024/coverage.pgw",
+      "bytes": 83,
+      "sha256": "9f81c524d903a128c708cbfa197685beaba8d1dfbb110d2a3e1091d8d42964e8"
+    },
+    {
+      "path": "satellite/summer_2024/coverage.png",
+      "bytes": 11325,
+      "sha256": "237614d302b6faa750b455e344c226d2b8f4e64ea92c2a41dd69820251a99268"
+    },
+    {
+      "path": "satellite/summer_2024/display.pgw",
+      "bytes": 83,
+      "sha256": "9f81c524d903a128c708cbfa197685beaba8d1dfbb110d2a3e1091d8d42964e8"
+    },
+    {
+      "path": "satellite/summer_2024/display.png",
+      "bytes": 10720,
+      "sha256": "c1cf56d06cbe9a7050abd2755f50d8dfa14f5ec1420a0d980603740a96e85a75"
+    },
+    {
+      "path": "satellite/summer_2024/no2.tif",
+      "bytes": 20877,
+      "sha256": "f816f8fbb6fdbd31b6367247c5d96c8847b65659666585e0ef8488554eebd6a3"
+    },
+    {
+      "path": "satellite/winter_2024_25/count.tif",
+      "bytes": 10485,
+      "sha256": "939072eb0d0f6bcd5a57aa7516c0c4454a66ed3c723e7f5ce02b8ebcf52972fd"
+    },
+    {
+      "path": "satellite/winter_2024_25/coverage.pgw",
+      "bytes": 83,
+      "sha256": "9f81c524d903a128c708cbfa197685beaba8d1dfbb110d2a3e1091d8d42964e8"
+    },
+    {
+      "path": "satellite/winter_2024_25/coverage.png",
+      "bytes": 11355,
+      "sha256": "164a755a46aa24621cca7a81f4943e64dede1624a68ce9bf7e9de381292604f0"
+    },
+    {
+      "path": "satellite/winter_2024_25/display.pgw",
+      "bytes": 83,
+      "sha256": "9f81c524d903a128c708cbfa197685beaba8d1dfbb110d2a3e1091d8d42964e8"
+    },
+    {
+      "path": "satellite/winter_2024_25/display.png",
+      "bytes": 13196,
+      "sha256": "f6bd1277f3c8b9ee39b72ebe16d1d20449c6dad009046194ab33fa0404a29aef"
+    },
+    {
+      "path": "satellite/winter_2024_25/no2.tif",
+      "bytes": 21141,
+      "sha256": "b317580520ed40333a0f56b113a55df03a1d93a6e413f131504c2b7825e31419"
+    },
+    {
+      "path": "stations.geojson",
+      "bytes": 16398,
+      "sha256": "df4c5aedec9d0ea02dfed635e8493207b0d916553bbb8da48aa0491be4d5506c"
+    },
+    {
+      "path": "terrain/elevation-3857.i16",
+      "bytes": 5289216,
+      "sha256": "4bfedfed5c9f3ed371a995abc4db4258781a8d59d3bc033417df4fee5c4792a2"
+    },
+    {
+      "path": "terrain/elevation-3857.json",
+      "bytes": 3850,
+      "sha256": "7d0fd3634f799b797e24207985750123571529e4046b0faaa60c6d0e5c400dc8"
+    },
+    {
+      "path": "terrain/hillshade-overlay.png",
+      "bytes": 1091272,
+      "sha256": "39f3023cbe5095cc59baf14794ee1b803a275805c1176f8f8b6399c725045986"
+    },
+    {
+      "path": "terrain/hillshade.pgw",
+      "bytes": 81,
+      "sha256": "ba9c253a5274c6af521543fc6559dd96a0e9890976d09c6d704b1a870be58238"
+    },
+    {
+      "path": "terrain/hillshade.png",
+      "bytes": 1661692,
+      "sha256": "b1bc0a14e628653aa5d6e5170cec2d03ae8900a9f30928569a516163d816acff"
+    },
+    {
+      "path": "terrain/metadata.json",
+      "bytes": 1924,
+      "sha256": "e47da1764e603fdd135e3fc3ab6a33513160110188f6dfd1ed60d99c366fbd3e"
+    }
+  ],
+  "schemas": {
+    "pm25/hourly.json": "pm25-hourly/v1: t0 + i*3600 s, null = missing, qc bit flags"
+  },
+  "inputs": {
+    "archive": {
+      "file": "almaty_pm25_project_fixed.zip",
+      "sha256": "6bf540a5fc1e59596767814266f680cab00626abdc9c1db203cc841d97b47f11",
+      "bytes": 34361420,
+      "unchanged_after_run": true
+    },
+    "files": [
+      {
+        "key": "hourly_clean",
+        "archive_path": "data/processed/clarity_winter2024_25_clean.csv",
+        "bytes": 5537809,
+        "sha256": "f99f50b7b30d309f57c510f41c6acb7cd690483400224743c1eed2512e8ae6ae"
+      },
+      {
+        "key": "hourly_final",
+        "archive_path": "data/processed/clarity_winter2024_25_final.csv",
+        "bytes": 6400943,
+        "sha256": "c32433889dc7b5c6ed8ff028534597b03f644afa28cf98a395746ff04313d166"
+      },
+      {
+        "key": "stations",
+        "archive_path": "data/processed/stations_with_srtm_elevation.csv",
+        "bytes": 3494,
+        "sha256": "46bd3348b44195226af5f3fdade8a7f8443a21b9ee059700b677b54ee5b61ce7"
+      },
+      {
+        "key": "boundary",
+        "archive_path": "data/geographic/almaty.geo.json",
+        "bytes": 37260,
+        "sha256": "ca9066576dbb413252cf2681799534dd1f0d6e6cc8e0e8607ec8ee59e66ee9c4"
+      },
+      {
+        "key": "dem_zip",
+        "archive_path": "data/geographic/appRasterSelectAPIService17921236917631944996768.tif.zip",
+        "bytes": 2559376,
+        "sha256": "2244b9f23883bea5c438c54794bf9db0dbb8fa149444a6d48f1f0d3d045e52a8"
+      },
+      {
+        "key": "reference_scenarios",
+        "archive_path": "outputs/qc_coverage_sensitivity/scenario_statistics.csv",
+        "bytes": 1636,
+        "sha256": "6c2dc7272d220e857b88edd6c72720dfecc15f7e18189a87f0a15e57990eb083"
+      },
+      {
+        "key": "upstream_exclusions",
+        "archive_path": "outputs/04_clarity_network_consistency.csv",
+        "bytes": 2453,
+        "sha256": "949aeeaf89048e5a10bd52ecabc93ea711f6dc7cecade2fd1c4bd3fe81df0c8d"
+      },
+      {
+        "key": "regression_reference",
+        "archive_path": "outputs/23_station_regression_data.csv",
+        "bytes": 4746,
+        "sha256": "c780fa3050b31802a6094a654711967a0f6d5c5f6fabd67128612602bcf53e10"
+      }
+    ],
+    "archive_members_extracted": 158
+  },
+  "sources": [
+    {
+      "id": "clarity",
+      "name": "Historical Air Quality Measurements: Almaty, KZ (Kaggle, fichka)",
+      "obtained_via": "Kaggle dataset, file air_quality_data.csv (archive data/raw/); hourly PM2.5 from Clarity sensors, aggregated from OpenAQ",
+      "links": [
+        "https://www.kaggle.com/datasets/fichka/almaty-air-quality-history/data",
+        "https://openaq.org"
+      ],
+      "license": "MIT, as stated on the Kaggle dataset page",
+      "license_status": "the raw CSV is not redistributed here; link to Kaggle instead"
+    },
+    {
+      "id": "srtm",
+      "name": "NASA SRTM GL1 (1 arc-second, about 30 m) DEM",
+      "obtained_via": "OpenTopography, SRTM GL1 GeoTIFF (archive data/geographic/*.tif.zip)",
+      "links": [
+        "https://doi.org/10.5069/G9445JDF",
+        "https://portal.opentopography.org/"
+      ],
+      "license": "NASA SRTM (2013), distributed by OpenTopography; public domain",
+      "license_status": "cite NASA SRTM and OpenTopography"
+    },
+    {
+      "id": "osm_boundary",
+      "name": "Almaty city boundary, OSM relation 2465058",
+      "obtained_via": "archive data/geographic/almaty.geo.json",
+      "links": [
+        "https://www.openstreetmap.org/relation/2465058",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "license": "ODbL 1.0, attribution '© OpenStreetMap contributors'",
+      "license_status": "attribution required on the map"
+    },
+    {
+      "id": "research",
+      "name": "Almaty PM2.5 analysis by Gaukhar Tashibayeva (Dec 2026 revision)",
+      "obtained_via": "almaty_pm25_project_fixed.zip",
+      "license": "author's own work",
+      "license_status": "author's own work"
+    }
+  ],
+  "pipeline": {
+    "config": "pipeline/config.yml",
+    "git_commit": "26a4780922f522362ea76be6d84d565dca85a0a8",
+    "python": "3.13.18",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "rasterio": "1.5.2",
+      "shapely": "2.2.0",
+      "Pillow": "13.0.0"
+    }
+  },
+  "availability": {
+    "satellite_no2": "not yet produced (needs Google Earth Engine pipeline)",
+    "terrain_3d": "not yet produced"
+  }
+}

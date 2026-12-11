@@ -1,0 +1,413 @@
+{
+  "dataset_version": "m1-winter2024_25-v1.0.0",
+  "period": {
+    "start_utc": "2024-12-01T00:00:00Z",
+    "end_utc_exclusive": "2025-03-01T00:00:00Z",
+    "hours": 2160,
+    "interval_rule": "half-open [start, end), UTC"
+  },
+  "metric": "median of hourly PM2.5 per station",
+  "unit": "µg/m³",
+  "default_scenario": "flat_ge_24h",
+  "coverage_rule": "station included if valid hours >= ceil(0.7 x 2160) = 1512",
+  "reference_statistics": {
+    "spearman_elevation_vs_median_pm25": {
+      "rho": -0.6738916256157633,
+      "p_value": 6.135158527387855e-05,
+      "n": 29
+    },
+    "kruskal_wallis_by_zone": {
+      "H": 14.946798029556646,
+      "p_value": 0.020674567231850943,
+      "zones": 7
+    },
+    "archive_agreement": {
+      "archive_row": "flat_ge_24h_coverage_70pct",
+      "stations": {
+        "recomputed": 29,
+        "archive": 29,
+        "match": true
+      },
+      "flagged_hours": {
+        "recomputed": 725,
+        "archive": 725,
+        "match": true
+      },
+      "spearman_rho": {
+        "recomputed": -0.6738916256157633,
+        "archive": -0.6738916256157633,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "spearman_p": {
+        "recomputed": 6.135158527387855e-05,
+        "archive": 6.135158527387855e-05,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_H": {
+        "recomputed": 14.946798029556646,
+        "archive": 14.946798029556646,
+        "abs_diff": 0.0,
+        "match": true
+      },
+      "kruskal_p": {
+        "recomputed": 0.020674567231850943,
+        "archive": 0.020674567231850943,
+        "abs_diff": 0.0,
+        "match": true
+      }
+    },
+    "note": "Association, not causation: elevation proxies inversions, private-sector heating and distance from the mountains."
+  },
+  "stations": [
+    {
+      "station_id": "2812689",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 70.47447916666667,
+      "mean_pm25": 91.27925324570941,
+      "p95_pm25": 240.55470833333308,
+      "sd_pm25": 70.55031784603341,
+      "elevation_m": 681.0,
+      "zone": "North Central"
+    },
+    {
+      "station_id": "2812651",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 63.537499999999994,
+      "mean_pm25": 81.7215538918868,
+      "p95_pm25": 212.59266666666662,
+      "sd_pm25": 60.776562893451974,
+      "elevation_m": 738.0,
+      "zone": "West Central"
+    },
+    {
+      "station_id": "2812749",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 63.44833333333334,
+      "mean_pm25": 83.43453733102574,
+      "p95_pm25": 224.71824999999973,
+      "sd_pm25": 66.81155965969073,
+      "elevation_m": 744.0,
+      "zone": "City Center"
+    },
+    {
+      "station_id": "2812821",
+      "n_valid_hours": 2030,
+      "coverage": 0.9398148148148148,
+      "passes_coverage": true,
+      "median_pm25": 61.6,
+      "mean_pm25": 88.54632321954062,
+      "p95_pm25": 260.4186874999999,
+      "sd_pm25": 80.12254985134052,
+      "elevation_m": 698.0,
+      "zone": "North Central"
+    },
+    {
+      "station_id": "2812792",
+      "n_valid_hours": 2074,
+      "coverage": 0.9601851851851851,
+      "passes_coverage": true,
+      "median_pm25": 61.56125,
+      "mean_pm25": 78.53636378834321,
+      "p95_pm25": 209.6525,
+      "sd_pm25": 59.81936946297238,
+      "elevation_m": 710.0,
+      "zone": "North Central"
+    },
+    {
+      "station_id": "2812635",
+      "n_valid_hours": 2120,
+      "coverage": 0.9814814814814815,
+      "passes_coverage": true,
+      "median_pm25": 60.288958333333326,
+      "mean_pm25": 72.08587004490691,
+      "p95_pm25": 165.08285416666666,
+      "sd_pm25": 49.550094443615706,
+      "elevation_m": 727.0,
+      "zone": "City Center"
+    },
+    {
+      "station_id": "2812563",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 59.78,
+      "mean_pm25": 82.60445741705247,
+      "p95_pm25": 236.63570833333318,
+      "sd_pm25": 69.72120411320391,
+      "elevation_m": 713.0,
+      "zone": "North Central"
+    },
+    {
+      "station_id": "2812726",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 56.67180555555556,
+      "mean_pm25": 70.6152267305579,
+      "p95_pm25": 169.07699999999994,
+      "sd_pm25": 52.91817486216503,
+      "elevation_m": 778.0,
+      "zone": "Southwest Suburbs"
+    },
+    {
+      "station_id": "2812649",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 55.144999999999996,
+      "mean_pm25": 70.93965789696736,
+      "p95_pm25": 182.82802083333328,
+      "sd_pm25": 55.16411966173823,
+      "elevation_m": 742.0,
+      "zone": "City Center"
+    },
+    {
+      "station_id": "2812826",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 54.26333333333333,
+      "mean_pm25": 65.96295970326612,
+      "p95_pm25": 155.7434999999997,
+      "sd_pm25": 45.748492352080355,
+      "elevation_m": 736.0,
+      "zone": "City Center"
+    },
+    {
+      "station_id": "2812565",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 49.295,
+      "mean_pm25": 69.71528082809174,
+      "p95_pm25": 198.73635416666667,
+      "sd_pm25": 60.45891229538385,
+      "elevation_m": 678.0,
+      "zone": "North Central"
+    },
+    {
+      "station_id": "2812687",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 49.20125,
+      "mean_pm25": 59.1889421828324,
+      "p95_pm25": 138.25112499999992,
+      "sd_pm25": 42.497077177140554,
+      "elevation_m": 816.0,
+      "zone": "City Center"
+    },
+    {
+      "station_id": "2812576",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 48.24375,
+      "mean_pm25": 62.92684798257569,
+      "p95_pm25": 168.95719999999952,
+      "sd_pm25": 49.831564536020814,
+      "elevation_m": 767.0,
+      "zone": "West Central"
+    },
+    {
+      "station_id": "2812833",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 43.96166666666666,
+      "mean_pm25": 52.43669713065676,
+      "p95_pm25": 117.79812499999986,
+      "sd_pm25": 35.552540016821574,
+      "elevation_m": 805.0,
+      "zone": "Southwest Suburbs"
+    },
+    {
+      "station_id": "2812809",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 43.0925,
+      "mean_pm25": 54.57233462163801,
+      "p95_pm25": 140.1929583333332,
+      "sd_pm25": 42.747763948357466,
+      "elevation_m": 776.0,
+      "zone": "West Residential"
+    },
+    {
+      "station_id": "2812632",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 41.724999999999994,
+      "mean_pm25": 57.2694807764734,
+      "p95_pm25": 158.41593055555552,
+      "sd_pm25": 47.3385150922433,
+      "elevation_m": 670.0,
+      "zone": "North Central"
+    },
+    {
+      "station_id": "2812561",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 40.88833333333333,
+      "mean_pm25": 49.64969143881774,
+      "p95_pm25": 113.07883333333328,
+      "sd_pm25": 34.046352442299685,
+      "elevation_m": 765.0,
+      "zone": "West Central"
+    },
+    {
+      "station_id": "2812784",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 40.665625000000006,
+      "mean_pm25": 51.62371474041006,
+      "p95_pm25": 135.13583333333332,
+      "sd_pm25": 43.647610658266764,
+      "elevation_m": 888.0,
+      "zone": "City Center"
+    },
+    {
+      "station_id": "2812717",
+      "n_valid_hours": 2106,
+      "coverage": 0.975,
+      "passes_coverage": true,
+      "median_pm25": 36.04666666666667,
+      "mean_pm25": 42.26456255838382,
+      "p95_pm25": 101.82000000000001,
+      "sd_pm25": 32.86799908982029,
+      "elevation_m": 880.0,
+      "zone": "West Residential"
+    },
+    {
+      "station_id": "2812716",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 29.492083333333333,
+      "mean_pm25": 38.27758265358612,
+      "p95_pm25": 110.53604166666665,
+      "sd_pm25": 35.425216239903975,
+      "elevation_m": 939.0,
+      "zone": "City Center"
+    },
+    {
+      "station_id": "2812769",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 27.550555555555555,
+      "mean_pm25": 33.372732145153584,
+      "p95_pm25": 93.54437499999986,
+      "sd_pm25": 29.81324991675069,
+      "elevation_m": 987.0,
+      "zone": "South Central"
+    },
+    {
+      "station_id": "2812775",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 26.82375,
+      "mean_pm25": 32.7313376809949,
+      "p95_pm25": 89.16295833333307,
+      "sd_pm25": 28.517455304157846,
+      "elevation_m": 1066.0,
+      "zone": "South Foothills"
+    },
+    {
+      "station_id": "2812751",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 26.389375,
+      "mean_pm25": 35.62649428999819,
+      "p95_pm25": 108.08783333333331,
+      "sd_pm25": 34.496751551745874,
+      "elevation_m": 955.0,
+      "zone": "South Central"
+    },
+    {
+      "station_id": "2812690",
+      "n_valid_hours": 2106,
+      "coverage": 0.975,
+      "passes_coverage": true,
+      "median_pm25": 25.333750000000002,
+      "mean_pm25": 30.156693154355583,
+      "p95_pm25": 87.205,
+      "sd_pm25": 29.143499668526776,
+      "elevation_m": 931.0,
+      "zone": "West Residential"
+    },
+    {
+      "station_id": "2812718",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 25.263333333333332,
+      "mean_pm25": 28.237274780293014,
+      "p95_pm25": 67.56424999999997,
+      "sd_pm25": 20.912533816463263,
+      "elevation_m": 697.0,
+      "zone": "West Central"
+    },
+    {
+      "station_id": "2819013",
+      "n_valid_hours": 2041,
+      "coverage": 0.9449074074074074,
+      "passes_coverage": true,
+      "median_pm25": 21.295,
+      "mean_pm25": 24.222416359677858,
+      "p95_pm25": 48.46,
+      "sd_pm25": 13.72789007386746,
+      "elevation_m": 774.0,
+      "zone": "Southwest Suburbs"
+    },
+    {
+      "station_id": "2812620",
+      "n_valid_hours": 2099,
+      "coverage": 0.9717592592592592,
+      "passes_coverage": true,
+      "median_pm25": 20.97,
+      "mean_pm25": 26.68255545312239,
+      "p95_pm25": 77.18149999999999,
+      "sd_pm25": 25.28377417971563,
+      "elevation_m": 1065.0,
+      "zone": "South Foothills"
+    },
+    {
+      "station_id": "2812753",
+      "n_valid_hours": 2160,
+      "coverage": 1.0,
+      "passes_coverage": true,
+      "median_pm25": 14.645,
+      "mean_pm25": 22.39761133992037,
+      "p95_pm25": 71.47404166666655,
+      "sd_pm25": 23.841120734003496,
+      "elevation_m": 1203.0,
+      "zone": "South Foothills"
+    },
+    {
+      "station_id": "2812756",
+      "n_valid_hours": 1979,
+      "coverage": 0.9162037037037037,
+      "passes_coverage": true,
+      "median_pm25": 5.026666666666666,
+      "mean_pm25": 8.799107466876226,
+      "p95_pm25": 28.16883333333332,
+      "sd_pm25": 9.742254882076475,
+      "elevation_m": 933.0,
+      "zone": "West Residential"
+    }
+  ]
+}

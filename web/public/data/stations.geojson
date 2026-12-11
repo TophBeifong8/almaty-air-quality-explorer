@@ -1,0 +1,673 @@
+{
+  "type": "FeatureCollection",
+  "crs_note": "EPSG:4326, coordinates [longitude, latitude]",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "2812561",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.80437,
+          43.29161
+        ]
+      },
+      "properties": {
+        "station_id": "2812561",
+        "name": "CHP",
+        "source": "Clarity",
+        "zone": "West Central",
+        "elevation_m": 765.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 40.88833333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812563",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.91084,
+          43.31676
+        ]
+      },
+      "properties": {
+        "station_id": "2812563",
+        "name": "School 137",
+        "source": "Clarity",
+        "zone": "North Central",
+        "elevation_m": 713.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 59.78
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812565",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9229,
+          43.35813
+        ]
+      },
+      "properties": {
+        "station_id": "2812565",
+        "name": "Kokzhiyek-63",
+        "source": "Clarity",
+        "zone": "North Central",
+        "elevation_m": 678.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 49.295
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812576",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8056,
+          43.24966
+        ]
+      },
+      "properties": {
+        "station_id": "2812576",
+        "name": "EkoPost",
+        "source": "Clarity",
+        "zone": "West Central",
+        "elevation_m": 767.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 48.24375
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812620",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.89771,
+          43.17658
+        ]
+      },
+      "properties": {
+        "station_id": "2812620",
+        "name": "Alatau",
+        "source": "Clarity",
+        "zone": "South Foothills",
+        "elevation_m": 1065.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2099,
+        "winter_coverage": 0.9717592592592592,
+        "winter_median_pm25": 20.97
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812632",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94705,
+          43.36861
+        ]
+      },
+      "properties": {
+        "station_id": "2812632",
+        "name": "Elaman 105 St.",
+        "source": "Clarity",
+        "zone": "North Central",
+        "elevation_m": 670.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 41.724999999999994
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812635",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.99159,
+          43.29678
+        ]
+      },
+      "properties": {
+        "station_id": "2812635",
+        "name": "Atyrau 54",
+        "source": "Clarity",
+        "zone": "City Center",
+        "elevation_m": 727.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2120,
+        "winter_coverage": 0.9814814814814815,
+        "winter_median_pm25": 60.288958333333326
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812649",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.92753,
+          43.28323
+        ]
+      },
+      "properties": {
+        "station_id": "2812649",
+        "name": "Shamiyeva St.",
+        "source": "Clarity",
+        "zone": "City Center",
+        "elevation_m": 742.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 55.144999999999996
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812651",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.84123,
+          43.29076
+        ]
+      },
+      "properties": {
+        "station_id": "2812651",
+        "name": "Kokkainar Micro",
+        "source": "Clarity",
+        "zone": "West Central",
+        "elevation_m": 738.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 63.537499999999994
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812687",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94537,
+          43.25348
+        ]
+      },
+      "properties": {
+        "station_id": "2812687",
+        "name": "KBTU",
+        "source": "Clarity",
+        "zone": "City Center",
+        "elevation_m": 816.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 49.20125
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812689",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.98193,
+          43.34158
+        ]
+      },
+      "properties": {
+        "station_id": "2812689",
+        "name": "Iliyski trakt",
+        "source": "Clarity",
+        "zone": "North Central",
+        "elevation_m": 681.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 70.47447916666667
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812690",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.82848,
+          43.18579
+        ]
+      },
+      "properties": {
+        "station_id": "2812690",
+        "name": "School 187",
+        "source": "Clarity",
+        "zone": "West Residential",
+        "elevation_m": 931.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2106,
+        "winter_coverage": 0.975,
+        "winter_median_pm25": 25.333750000000002
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812716",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96028,
+          43.22833
+        ]
+      },
+      "properties": {
+        "station_id": "2812716",
+        "name": "Ritz Palace",
+        "source": "Clarity",
+        "zone": "City Center",
+        "elevation_m": 939.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 29.492083333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812717",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8555,
+          43.21431
+        ]
+      },
+      "properties": {
+        "station_id": "2812717",
+        "name": "Mamyr-3",
+        "source": "Clarity",
+        "zone": "West Residential",
+        "elevation_m": 880.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2106,
+        "winter_coverage": 0.975,
+        "winter_median_pm25": 36.04666666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812718",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8433,
+          43.34819
+        ]
+      },
+      "properties": {
+        "station_id": "2812718",
+        "name": "Gymnasium 39",
+        "source": "Clarity",
+        "zone": "West Central",
+        "elevation_m": 697.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 25.263333333333332
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812726",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.80013,
+          43.23396
+        ]
+      },
+      "properties": {
+        "station_id": "2812726",
+        "name": "Hospital-7",
+        "source": "Clarity",
+        "zone": "Southwest Suburbs",
+        "elevation_m": 778.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 56.67180555555556
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812749",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.90347,
+          43.27865
+        ]
+      },
+      "properties": {
+        "station_id": "2812749",
+        "name": "Ryskulova 81",
+        "source": "Clarity",
+        "zone": "City Center",
+        "elevation_m": 744.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 63.44833333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812751",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94964,
+          43.21846
+        ]
+      },
+      "properties": {
+        "station_id": "2812751",
+        "name": "School 77",
+        "source": "Clarity",
+        "zone": "South Central",
+        "elevation_m": 955.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 26.389375
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812753",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8992,
+          43.15476
+        ]
+      },
+      "properties": {
+        "station_id": "2812753",
+        "name": "School 190",
+        "source": "Clarity",
+        "zone": "South Foothills",
+        "elevation_m": 1203.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 14.645
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812756",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.85428,
+          43.19957
+        ]
+      },
+      "properties": {
+        "station_id": "2812756",
+        "name": "School 175",
+        "source": "Clarity",
+        "zone": "West Residential",
+        "elevation_m": 933.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 1979,
+        "winter_coverage": 0.9162037037037037,
+        "winter_median_pm25": 5.026666666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812769",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.90963,
+          43.19365
+        ]
+      },
+      "properties": {
+        "station_id": "2812769",
+        "name": "Nicolas International chain of wineries",
+        "source": "Clarity",
+        "zone": "South Central",
+        "elevation_m": 987.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 27.550555555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812775",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.85234,
+          43.17203
+        ]
+      },
+      "properties": {
+        "station_id": "2812775",
+        "name": "School 192",
+        "source": "Clarity",
+        "zone": "South Foothills",
+        "elevation_m": 1066.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 26.82375
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812784",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94481,
+          43.2368
+        ]
+      },
+      "properties": {
+        "station_id": "2812784",
+        "name": "Respublika 4",
+        "source": "Clarity",
+        "zone": "City Center",
+        "elevation_m": 888.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 40.665625000000006
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812792",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94217,
+          43.3104
+        ]
+      },
+      "properties": {
+        "station_id": "2812792",
+        "name": "Kotelnikova St.",
+        "source": "Clarity",
+        "zone": "North Central",
+        "elevation_m": 710.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2074,
+        "winter_coverage": 0.9601851851851851,
+        "winter_median_pm25": 61.56125
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812809",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.82872,
+          43.24283
+        ]
+      },
+      "properties": {
+        "station_id": "2812809",
+        "name": "AsiaFood",
+        "source": "Clarity",
+        "zone": "West Residential",
+        "elevation_m": 776.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 43.0925
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812821",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.91287,
+          43.33584
+        ]
+      },
+      "properties": {
+        "station_id": "2812821",
+        "name": "School 160",
+        "source": "Clarity",
+        "zone": "North Central",
+        "elevation_m": 698.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2030,
+        "winter_coverage": 0.9398148148148148,
+        "winter_median_pm25": 61.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812826",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9898,
+          43.29171
+        ]
+      },
+      "properties": {
+        "station_id": "2812826",
+        "name": "Zhetysu 47",
+        "source": "Clarity",
+        "zone": "City Center",
+        "elevation_m": 736.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 54.26333333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2812833",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.77692,
+          43.20533
+        ]
+      },
+      "properties": {
+        "station_id": "2812833",
+        "name": "DIS-7",
+        "source": "Clarity",
+        "zone": "Southwest Suburbs",
+        "elevation_m": 805.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2160,
+        "winter_coverage": 1.0,
+        "winter_median_pm25": 43.96166666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2819013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.77749,
+          43.2288
+        ]
+      },
+      "properties": {
+        "station_id": "2819013",
+        "name": "Nurly street",
+        "source": "Clarity",
+        "zone": "Southwest Suburbs",
+        "elevation_m": 774.0,
+        "qc_status": "included",
+        "qc_scenario": "flat_ge_24h",
+        "winter_valid_hours": 2041,
+        "winter_coverage": 0.9449074074074074,
+        "winter_median_pm25": 21.295
+      }
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+ "file": "elevation-3857.i16",
+ "dtype": "int16",
+ "byte_order": "little-endian",
+ "units": "meters (EGM96, SRTM)",
+ "width": 1552,
+ "height": 1704,
+ "row_order": "row 0 = north",
+ "nodata": -32768,
+ "crs": "EPSG:3857",
+ "extent": {
+  "xmin": 8538189.482807484,
+  "ymin": 5319624.37150962,
+  "xmax": 8593853.938110111,
+  "ymax": 5380740.500269722,
+  "spatialReference": {
+   "wkid": 3857
+  }
+ },
+ "cell_size_m": {
+  "x": 35.86627274653887,
+  "y": 35.86627274653887
+ },
+ "valid_range_m": [
+  607,
+  4373
+ ],
+ "resampling": "bilinear (values, rounded to 1 m), nearest (NoData mask)",
+ "control_points": {
+  "stations": 29,
+  "max_abs_diff_m": 2.0,
+  "rows": [
+   {
+    "station_id": "2812561",
+    "elevation_m": 765.0,
+    "grid_m": 765,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812563",
+    "elevation_m": 713.0,
+    "grid_m": 713,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812565",
+    "elevation_m": 678.0,
+    "grid_m": 678,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812576",
+    "elevation_m": 767.0,
+    "grid_m": 766,
+    "diff_m": -1.0
+   },
+   {
+    "station_id": "2812620",
+    "elevation_m": 1065.0,
+    "grid_m": 1065,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812632",
+    "elevation_m": 670.0,
+    "grid_m": 671,
+    "diff_m": 1.0
+   },
+   {
+    "station_id": "2812635",
+    "elevation_m": 727.0,
+    "grid_m": 726,
+    "diff_m": -1.0
+   },
+   {
+    "station_id": "2812649",
+    "elevation_m": 742.0,
+    "grid_m": 742,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812651",
+    "elevation_m": 738.0,
+    "grid_m": 738,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812687",
+    "elevation_m": 816.0,
+    "grid_m": 815,
+    "diff_m": -1.0
+   },
+   {
+    "station_id": "2812689",
+    "elevation_m": 681.0,
+    "grid_m": 681,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812690",
+    "elevation_m": 931.0,
+    "grid_m": 931,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812716",
+    "elevation_m": 939.0,
+    "grid_m": 939,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812717",
+    "elevation_m": 880.0,
+    "grid_m": 881,
+    "diff_m": 1.0
+   },
+   {
+    "station_id": "2812718",
+    "elevation_m": 697.0,
+    "grid_m": 696,
+    "diff_m": -1.0
+   },
+   {
+    "station_id": "2812726",
+    "elevation_m": 778.0,
+    "grid_m": 777,
+    "diff_m": -1.0
+   },
+   {
+    "station_id": "2812749",
+    "elevation_m": 744.0,
+    "grid_m": 744,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812751",
+    "elevation_m": 955.0,
+    "grid_m": 955,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812753",
+    "elevation_m": 1203.0,
+    "grid_m": 1202,
+    "diff_m": -1.0
+   },
+   {
+    "station_id": "2812756",
+    "elevation_m": 933.0,
+    "grid_m": 933,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812769",
+    "elevation_m": 987.0,
+    "grid_m": 987,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812775",
+    "elevation_m": 1066.0,
+    "grid_m": 1065,
+    "diff_m": -1.0
+   },
+   {
+    "station_id": "2812784",
+    "elevation_m": 888.0,
+    "grid_m": 886,
+    "diff_m": -2.0
+   },
+   {
+    "station_id": "2812792",
+    "elevation_m": 710.0,
+    "grid_m": 710,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812809",
+    "elevation_m": 776.0,
+    "grid_m": 775,
+    "diff_m": -1.0
+   },
+   {
+    "station_id": "2812821",
+    "elevation_m": 698.0,
+    "grid_m": 699,
+    "diff_m": 1.0
+   },
+   {
+    "station_id": "2812826",
+    "elevation_m": 736.0,
+    "grid_m": 736,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2812833",
+    "elevation_m": 805.0,
+    "grid_m": 805,
+    "diff_m": 0.0
+   },
+   {
+    "station_id": "2819013",
+    "elevation_m": 774.0,
+    "grid_m": 773,
+    "diff_m": -1.0
+   }
+  ]
+ },
+ "sha256": "4bfedfed5c9f3ed371a995abc4db4258781a8d59d3bc033417df4fee5c4792a2",
+ "bytes": 5289216,
+ "note": "Display product for the 3D view only; analysis uses the original DEM."
+}

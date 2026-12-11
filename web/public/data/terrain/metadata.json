@@ -1,0 +1,63 @@
+{
+  "image": "hillshade.png",
+  "world_file": "hillshade.pgw",
+  "crs": "EPSG:3857",
+  "width": 1552,
+  "height": 1704,
+  "extent": {
+    "xmin": 8538189.482807484,
+    "ymin": 5319624.37150962,
+    "xmax": 8593853.938110111,
+    "ymax": 5380740.500269722,
+    "spatialReference": {
+      "wkid": 3857
+    }
+  },
+  "extent_lonlat": {
+    "west": 76.69986111114514,
+    "south": 43.05025546056453,
+    "east": 77.19990342095052,
+    "north": 43.4501388888867
+  },
+  "source_dem_bounds_epsg4326": {
+    "west": 76.69986111114514,
+    "south": 43.05013888888664,
+    "east": 77.19986111114521,
+    "north": 43.4501388888867
+  },
+  "nodata": "transparent (alpha = 0); source DEM NoData = -32768 is kept in the analytical raster",
+  "encoding": "8-bit grayscale + alpha; 0 = full shadow, 255 = full light",
+  "overlay_image": "hillshade-overlay.png",
+  "overlay_encoding": "for multiply blending over a basemap: gray = shade / shade of flat ground (flat = white, no change), alpha fades to 0 over 4000 m at the data edge",
+  "method": {
+    "algorithm": "Horn 1981",
+    "azimuth_deg": 315,
+    "altitude_deg": 45,
+    "z_factor": 1.0,
+    "pixel_spacing_m": {
+      "x": 22.558189263447016,
+      "y": 30.860438964588255,
+      "at_latitude": 43.25013888888667
+    },
+    "computed_on": "native EPSG:4326 grid",
+    "display_resampling": "bilinear (shade), nearest (NoData mask)"
+  },
+  "source": {
+    "dataset": "SRTM GL1 1 arc-second",
+    "file": "appRasterSelectAPIService17921236917631944996768.tif",
+    "crs": "EPSG:4326",
+    "resolution_deg": [
+      0.0002777777777778146,
+      0.0002777777777778146
+    ],
+    "nodata": -32768.0,
+    "bounds_epsg4326": {
+      "west": 76.69986111114514,
+      "south": 43.05013888888664,
+      "east": 77.19986111114521,
+      "north": 43.4501388888867
+    },
+    "license_source_id": "srtm"
+  },
+  "note": "Display product only. Use the original DEM for any elevation analysis."
+}

@@ -1,0 +1,82 @@
+# Almaty Air Quality Explorer: configuration of the ground PM2.5 pipeline.
+# All relative paths are resolved from the repository root (the folder above pipeline/).
+
+dataset_version: "m1-winter2024_25-v1.0.0"
+
+archive:
+  # Read-only copy of my research archive. Never modified by the pipeline.
+  zip: data/private/research_archive/almaty_pm25_project_fixed.zip
+  # The ZIP is extracted here (macOS metadata skipped). Deleted and recreated on each run.
+  extract_dir: data/private/research_archive/extracted
+  # Folder name inside the ZIP.
+  root: almaty_pm25_project_fixed
+
+inputs:  # paths inside the archive root
+  hourly_clean: data/processed/clarity_winter2024_25_clean.csv      # 29 stations x 2160 h, before flat-run masking
+  hourly_final: data/processed/clarity_winter2024_25_final.csv      # archive's final valid-only set (reference)
+  stations: data/processed/stations_with_srtm_elevation.csv         # station table with zone and elevation_m
+  boundary: data/geographic/almaty.geo.json
+  dem_zip: data/geographic/appRasterSelectAPIService17921236917631944996768.tif.zip
+  reference_scenarios: outputs/qc_coverage_sensitivity/scenario_statistics.csv
+  upstream_exclusions: outputs/04_clarity_network_consistency.csv  # why 33 -> 29 stations (archive step 04)
+  regression_reference: outputs/23_station_regression_data.csv     # model table written by archive step 23
+
+period:  # UTC, half-open [start, end)
+  start: "2024-12-01T00:00:00Z"
+  end: "2025-03-01T00:00:00Z"
+
+qc:
+  coverage_fraction: 0.70        # station needs >= ceil(0.70 * expected) valid hours (1512 of 2160)
+  daily_coverage_fraction: 0.70  # for one UTC day: ceil(0.70 * 24) = 17 hours
+  flat_run_scenarios: [24, 48, 72]   # exact-constant runs of >= N consecutive hours
+  default_scenario: flat_ge_24h      # the 29-station final set used in the research
+  dead_sensor_sd: 0.5            # informational check: station SD below this looks like a dead sensor
+
+reference:
+  # Agreement tolerance for recomputed vs archive statistics.
+  stat_tolerance: 1.0e-8
+  elevation_tolerance_m: 0.0
+  expected_stations: 29
+  expected_hours: 2160
+
+terrain:
+  azimuth_deg: 315
+  altitude_deg: 45
+  z_factor: 1.0
+  web_crs: "EPSG:3857"
+  overlay_fade_m: 4000   # basemap overlay fades out over this distance at the edge of the DEM
+
+output:
+  web_dir: web/public/data
+  docs_dir: docs
+
+satellite:
+  # Sentinel-5P NO2 exported by gee/sentinel5p_no2.js. Copy the files from Google Drive here.
+  input_dir: data/private/satellite
+  metadata_csv: s5p_no2_export_metadata.csv
+  boundary: web/public/data/boundary.geojson   # written by run_pipeline
+  collection: COPERNICUS/S5P/OFFL/L3_NO2
+  band: tropospheric_NO2_column_number_density
+  nodata: -9999
+  expected_pixel_deg: 0.01          # native L3 grid, about 1113 m
+  export_box: [76.68, 42.98, 77.22, 43.46]   # same rectangle as exportRegion in the GEE script
+  max_abs_column_mol_m2: 0.05       # far above any real column; catches unit mistakes
+  outlier_below_mol_m2: -0.001      # catalog hint; such pixels are counted, not removed
+  periods:  # UTC, half-open [start, end); same order as on the map
+    - id: winter_2024_25
+      label: "Winter 2024/25"
+      file: s5p_no2_winter_2024_25.tif
+      start: "2024-12-01T00:00:00Z"
+      end: "2025-03-01T00:00:00Z"
+    - id: summer_2024
+      label: "Summer 2024"
+      file: s5p_no2_summer_2024.tif
+      start: "2024-06-01T00:00:00Z"
+      end: "2024-09-01T00:00:00Z"
+  display:
+    percentiles: [2, 98]
+    round_to_umol_m2: 5
+    upscale: 8
+    # magma-like ramp, dark = low column, light = high column
+    palette: ["#000004", "#3b0f70", "#8c2981", "#de4968", "#fe9f6d", "#fcfdbf"]
+    coverage_palette: ["#deebf7", "#9ecae1", "#3182bd", "#08519c"]

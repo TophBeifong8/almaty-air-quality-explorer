@@ -1,0 +1,29 @@
+# Raw and licensed source data stay out of the repository.
+# web/public/data/ holds the processed files the site needs and is committed.
+data/private/
+data/intermediate/
+data/raw/
+air_quality_data.csv
+*.zip
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Web
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+credentials*.json
+*service-account*.json
+
+# OS
+.DS_Store
+__MACOSX/

@@ -18,7 +18,7 @@
     },
     "kruskal_wallis_by_zone": {
       "H": 14.946798029556646,
-      "p_value": 0.020674567231850943,
+      "p_value": 0.020674567231850932,
       "zones": 7
     },
     "archive_agreement": {
@@ -52,9 +52,9 @@
         "match": true
       },
       "kruskal_p": {
-        "recomputed": 0.020674567231850943,
+        "recomputed": 0.020674567231850932,
         "archive": 0.020674567231850943,
-        "abs_diff": 0.0,
+        "abs_diff": 1.0408340855860843e-17,
         "match": true
       }
     },

@@ -3,7 +3,7 @@
   "caveats": [
     "TROPOMI processor versions differ between seasons (Winter 2024/25 2.8.0; Summer 2024 2.6.0); part of the seasonal difference may come from the retrieval algorithm."
   ],
-  "generated_utc": "2026-12-07T11:59:49Z",
+  "generated_utc": "2026-12-18T05:34:27Z",
   "collection": "COPERNICUS/S5P/OFFL/L3_NO2",
   "band": "tropospheric_NO2_column_number_density",
   "units": "mol/m^2",

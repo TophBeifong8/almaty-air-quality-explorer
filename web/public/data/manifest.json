@@ -1,6 +1,6 @@
 {
   "dataset_version": "m1-winter2024_25-v1.0.0",
-  "generated_utc": "2026-12-07T10:38:16Z",
+  "generated_utc": "2026-12-18T05:34:17Z",
   "status": "ok",
   "time": {
     "zone": "UTC",
@@ -23,13 +23,13 @@
     },
     {
       "path": "findings/elevation-regression.json",
-      "bytes": 5844,
-      "sha256": "b1366fcef60fda329e246a6f6fe4e48cd22673f2dfe11b92e4f77f86595f3c90"
+      "bytes": 5875,
+      "sha256": "c8553b7dac365c796785368d9130cc39a49b65e8abdd9ac1beefcea4abef4eca"
     },
     {
       "path": "pm25/baseline-summary.json",
-      "bytes": 11539,
-      "sha256": "385fa60c711f5b09eb102d82f439bca6897e1f1cc644d76d019657b88473127d"
+      "bytes": 11558,
+      "sha256": "506ef1150fdb37be095478eb9195ae89b84ed2c3a19bd0388468aa7d1c27739e"
     },
     {
       "path": "pm25/hourly.json",
@@ -38,18 +38,18 @@
     },
     {
       "path": "pm25/qc-summary.json",
-      "bytes": 20152,
-      "sha256": "4104ec1a5d4e6cd20253bcb9d0f1c7a6ca32075d04d64303efbd7ada0bc410b4"
+      "bytes": 20199,
+      "sha256": "206f550562eb6e36fd412c0b157bae959264d259dcec9c29f53d58ff8b9fee65"
     },
     {
       "path": "satellite/index.json",
       "bytes": 7494,
-      "sha256": "4dfaaa38dd02d8a11e287b3c3076bc5c2b63eb67bf33e57883564fad58c3ff2b"
+      "sha256": "fa9efac2da6b7486c196aa6753327e82ec03d127d6f43c585ae854b004ca728b"
     },
     {
       "path": "satellite/summer_2024/count.tif",
-      "bytes": 10425,
-      "sha256": "ec585ef08772cf597d0fc8095539ccebd1d05537ba32be903c9791b3660d2789"
+      "bytes": 4400,
+      "sha256": "80853b2e79f69e47dff8f91144099dae7242344c809a2ecc8c0cf10820304709"
     },
     {
       "path": "satellite/summer_2024/coverage.pgw",
@@ -58,8 +58,8 @@
     },
     {
       "path": "satellite/summer_2024/coverage.png",
-      "bytes": 11325,
-      "sha256": "237614d302b6faa750b455e344c226d2b8f4e64ea92c2a41dd69820251a99268"
+      "bytes": 5438,
+      "sha256": "a992cfb1539d62e916faed4a9c4fe348ca61abb800ddcbb3f67c28aa506a5fc4"
     },
     {
       "path": "satellite/summer_2024/display.pgw",
@@ -68,18 +68,18 @@
     },
     {
       "path": "satellite/summer_2024/display.png",
-      "bytes": 10720,
-      "sha256": "c1cf56d06cbe9a7050abd2755f50d8dfa14f5ec1420a0d980603740a96e85a75"
+      "bytes": 4816,
+      "sha256": "dd1102988ff24c41e047d22b13272a18d7fca55e15abc7a3d348341e4ab5b791"
     },
     {
       "path": "satellite/summer_2024/no2.tif",
-      "bytes": 20877,
-      "sha256": "f816f8fbb6fdbd31b6367247c5d96c8847b65659666585e0ef8488554eebd6a3"
+      "bytes": 14837,
+      "sha256": "da2de51fa48090536db430a10b4c8e460272ccb4c7014235903221690117f286"
     },
     {
       "path": "satellite/winter_2024_25/count.tif",
-      "bytes": 10485,
-      "sha256": "939072eb0d0f6bcd5a57aa7516c0c4454a66ed3c723e7f5ce02b8ebcf52972fd"
+      "bytes": 4458,
+      "sha256": "b5b9a7be85383abc24137e2802495307637e03a77379948d96d97a7fbdcc9f55"
     },
     {
       "path": "satellite/winter_2024_25/coverage.pgw",
@@ -88,8 +88,8 @@
     },
     {
       "path": "satellite/winter_2024_25/coverage.png",
-      "bytes": 11355,
-      "sha256": "164a755a46aa24621cca7a81f4943e64dede1624a68ce9bf7e9de381292604f0"
+      "bytes": 5480,
+      "sha256": "b322cc8fc3449f6bc39b5d16985cc626ff18b38308bf9e36f249cf5c58eb1dab"
     },
     {
       "path": "satellite/winter_2024_25/display.pgw",
@@ -98,13 +98,13 @@
     },
     {
       "path": "satellite/winter_2024_25/display.png",
-      "bytes": 13196,
-      "sha256": "f6bd1277f3c8b9ee39b72ebe16d1d20449c6dad009046194ab33fa0404a29aef"
+      "bytes": 7241,
+      "sha256": "be99ccf1c919d0366c3ee13ae346fdef804d75d10b3881d0ddf1a67394480a03"
     },
     {
       "path": "satellite/winter_2024_25/no2.tif",
-      "bytes": 21141,
-      "sha256": "b317580520ed40333a0f56b113a55df03a1d93a6e413f131504c2b7825e31419"
+      "bytes": 15103,
+      "sha256": "55a31dd581edeca7cd38b8ef237e0825f26629a3d212bca504de827bb2432629"
     },
     {
       "path": "stations.geojson",
@@ -123,23 +123,23 @@
     },
     {
       "path": "terrain/hillshade-overlay.png",
-      "bytes": 1091272,
-      "sha256": "39f3023cbe5095cc59baf14794ee1b803a275805c1176f8f8b6399c725045986"
+      "bytes": 1078319,
+      "sha256": "6dec4b8735a3ad9b85fdbf31c200c6a86e46248ee4c43621fc1fcbb8878da046"
     },
     {
       "path": "terrain/hillshade.pgw",
-      "bytes": 81,
-      "sha256": "ba9c253a5274c6af521543fc6559dd96a0e9890976d09c6d704b1a870be58238"
+      "bytes": 80,
+      "sha256": "8d47f98ba69b65081dd69b440df077b470c4155f95d04f440ecf7e966abe91d2"
     },
     {
       "path": "terrain/hillshade.png",
-      "bytes": 1661692,
-      "sha256": "b1bc0a14e628653aa5d6e5170cec2d03ae8900a9f30928569a516163d816acff"
+      "bytes": 1661376,
+      "sha256": "5494feb87848a75528c659672e6fd07f2c8bee2ba3154a622f5741833c464741"
     },
     {
       "path": "terrain/metadata.json",
-      "bytes": 1924,
-      "sha256": "e47da1764e603fdd135e3fc3ab6a33513160110188f6dfd1ed60d99c366fbd3e"
+      "bytes": 1926,
+      "sha256": "ddad0b58261d53b86d2edeba51dc6e91b54315dd46f492fb6208bc59602142df"
     }
   ],
   "schemas": {
@@ -248,8 +248,8 @@
   ],
   "pipeline": {
     "config": "pipeline/config.yml",
-    "git_commit": "26a4780922f522362ea76be6d84d565dca85a0a8",
-    "python": "3.13.18",
+    "git_commit": "0f38878f8ab1c56e3a10581dc110520cb8178d3a",
+    "python": "3.12.10",
     "packages": {
       "numpy": "2.5.5",
       "pandas": "3.1.2",

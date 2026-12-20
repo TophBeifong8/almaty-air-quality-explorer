@@ -1,6 +1,6 @@
 {
   "dataset_version": "m1-winter2024_25-v1.0.0",
-  "generated_utc": "2026-12-18T05:34:17Z",
+  "generated_utc": "2026-12-20T10:06:39Z",
   "status": "ok",
   "time": {
     "zone": "UTC",
@@ -23,13 +23,13 @@
     },
     {
       "path": "findings/elevation-regression.json",
-      "bytes": 5875,
-      "sha256": "c8553b7dac365c796785368d9130cc39a49b65e8abdd9ac1beefcea4abef4eca"
+      "bytes": 5766,
+      "sha256": "95ebeeab485fd0311f42087a145271bc89b326d6ddaa611d63f8b7a4bbbd0f96"
     },
     {
       "path": "pm25/baseline-summary.json",
-      "bytes": 11558,
-      "sha256": "506ef1150fdb37be095478eb9195ae89b84ed2c3a19bd0388468aa7d1c27739e"
+      "bytes": 11553,
+      "sha256": "be2b8d05a0396190e5f56740928c9e96a08b5af1796a1435fb7d6ad1184c1c81"
     },
     {
       "path": "pm25/hourly.json",
@@ -38,13 +38,13 @@
     },
     {
       "path": "pm25/qc-summary.json",
-      "bytes": 20199,
-      "sha256": "206f550562eb6e36fd412c0b157bae959264d259dcec9c29f53d58ff8b9fee65"
+      "bytes": 20342,
+      "sha256": "ef1776db5924945dcb1da1e1f7250bc23ec35a5a7e1ef482a6e8159939a0129a"
     },
     {
       "path": "satellite/index.json",
       "bytes": 7494,
-      "sha256": "fa9efac2da6b7486c196aa6753327e82ec03d127d6f43c585ae854b004ca728b"
+      "sha256": "c73446b4d2799b52dd247d9aef5d27451ea7833fe5284b5bde457ca40dcedddd"
     },
     {
       "path": "satellite/summer_2024/count.tif",
@@ -248,7 +248,7 @@
   ],
   "pipeline": {
     "config": "pipeline/config.yml",
-    "git_commit": "0f38878f8ab1c56e3a10581dc110520cb8178d3a",
+    "git_commit": "251b878ef6783b5d693c18b62620b9f6e0eafa5f",
     "python": "3.12.10",
     "packages": {
       "numpy": "2.5.5",

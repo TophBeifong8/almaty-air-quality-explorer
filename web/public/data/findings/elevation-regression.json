@@ -16,53 +16,53 @@
   ],
   "full": {
     "n": 29,
-    "r_squared": 0.5025678418598185,
-    "adj_r_squared": 0.46430382969518924,
+    "r_squared": 0.5025678418598183,
+    "adj_r_squared": 0.4643038296951889,
     "elevation_per_100m": {
-      "coef_log": -0.30909881975537473,
+      "coef_log": -0.3090988197553741,
       "ci95_log": [
-        -0.4377112086893663,
-        -0.18048643082138313
+        -0.437711208689365,
+        -0.1804864308213833
       ],
-      "std_err_hc3": 0.06561977156134996,
-      "p_value": 2.4716735175180402e-06,
-      "multiplier": 0.7341082220468144,
+      "std_err_hc3": 0.06561977156134957,
+      "p_value": 2.4716735175178102e-06,
+      "multiplier": 0.7341082220468148,
       "multiplier_ci95": [
-        0.6455121742487233,
-        0.8348640090389446
+        0.6455121742487242,
+        0.8348640090389445
       ],
-      "percent_change": -26.589177795318562,
+      "percent_change": -26.58917779531852,
       "percent_change_ci95": [
-        -35.448782575127666,
-        -16.513599096105537
+        -35.44878257512758,
+        -16.513599096105548
       ]
     },
     "distance_per_km": {
-      "coef_log": -0.033800729927533295,
+      "coef_log": -0.03380072992753335,
       "ci95_log": [
-        -0.06163992287093313,
-        -0.005961536984133455
+        -0.06163992287093319,
+        -0.005961536984133507
       ],
-      "std_err_hc3": 0.014203930869644464,
-      "p_value": 0.017327943766410732,
-      "multiplier": 0.966764132603137,
+      "std_err_hc3": 0.014203930869644466,
+      "p_value": 0.017327943766410572,
+      "multiplier": 0.9667641326031369,
       "multiplier_ci95": [
         0.9402213780604487,
-        0.9940561977179446
+        0.9940561977179445
       ],
-      "percent_change": -3.3235867396863017,
+      "percent_change": -3.323586739686313,
       "percent_change_ci95": [
         -5.97786219395513,
-        -0.5943802282055377
+        -0.5943802282055488
       ]
     }
   },
   "vif": {
-    "elev_100m": 1.1149667875681413,
-    "dist_center_km": 1.114966787568141
+    "elev_100m": 1.114966787568141,
+    "dist_center_km": 1.1149667875681413
   },
   "residual_morans_i": {
-    "I": -0.07383550985127336,
+    "I": -0.07383550985127316,
     "expected_I": -0.03571428571428571,
     "p_value": 0.1989,
     "permutations": 9999,
@@ -71,24 +71,24 @@
   },
   "elevation_only": {
     "n": 29,
-    "r_squared": 0.4497153665443189,
+    "r_squared": 0.44971536654431854,
     "elevation_per_100m": {
-      "coef_log": -0.27691108978493184,
+      "coef_log": -0.2769110897849317,
       "ci95_log": [
-        -0.37910440239897336,
-        -0.17471777717089032
+        -0.37910440239897314,
+        -0.17471777717089024
       ],
-      "std_err_hc3": 0.052140403303391966,
-      "p_value": 1.0910100111652211e-07,
-      "multiplier": 0.758121898895189,
+      "std_err_hc3": 0.052140403303391925,
+      "p_value": 1.0910100111652167e-07,
+      "multiplier": 0.7581218988951891,
       "multiplier_ci95": [
-        0.6844741481927054,
-        0.8396939681389306
+        0.6844741481927055,
+        0.8396939681389307
       ],
-      "percent_change": -24.187810110481102,
+      "percent_change": -24.187810110481088,
       "percent_change_ci95": [
-        -31.552585180729466,
-        -16.03060318610694
+        -31.55258518072945,
+        -16.03060318610693
       ]
     }
   },
@@ -96,48 +96,48 @@
     "station_id": "2812756",
     "name": "School 175",
     "median_pm25": 5.026666666666666,
-    "cooks_distance": 0.3674336707798369
+    "cooks_distance": 0.3674336707798372
   },
   "without_most_influential": {
     "n": 28,
-    "r_squared": 0.6980086850139959,
-    "adj_r_squared": 0.6738493798151156,
+    "r_squared": 0.6980086850139958,
+    "adj_r_squared": 0.6738493798151155,
     "elevation_per_100m": {
-      "coef_log": -0.26859912192867286,
+      "coef_log": -0.26859912192867247,
       "ci95_log": [
-        -0.32447257600671786,
-        -0.21272566785062785
+        -0.3244725760067168,
+        -0.2127256678506281
       ],
-      "std_err_hc3": 0.02850738815548025,
-      "p_value": 4.4220508530478845e-21,
-      "multiplier": 0.7644496453310903,
+      "std_err_hc3": 0.028507388155479915,
+      "p_value": 4.422050853043818e-21,
+      "multiplier": 0.7644496453310905,
       "multiplier_ci95": [
-        0.7229085324167652,
-        0.8083778708395793
+        0.7229085324167659,
+        0.8083778708395791
       ],
-      "percent_change": -23.55503546689097,
+      "percent_change": -23.55503546689095,
       "percent_change_ci95": [
-        -27.709146758323477,
-        -19.162212916042066
+        -27.70914675832341,
+        -19.162212916042087
       ]
     },
     "distance_per_km": {
-      "coef_log": -0.03084120551798466,
+      "coef_log": -0.03084120551798481,
       "ci95_log": [
-        -0.05726619405244366,
-        -0.004416216983525657
+        -0.05726619405244384,
+        -0.004416216983525782
       ],
-      "std_err_hc3": 0.013482384749360673,
-      "p_value": 0.022165572636144246,
-      "multiplier": 0.9696295326711226,
+      "std_err_hc3": 0.013482384749360686,
+      "p_value": 0.022165572636143712,
+      "multiplier": 0.9696295326711225,
       "multiplier_ci95": [
-        0.9443426575069399,
-        0.9955935201636387
+        0.9443426575069397,
+        0.9955935201636386
       ],
-      "percent_change": -3.037046732887738,
+      "percent_change": -3.0370467328877493,
       "percent_change_ci95": [
-        -5.56573424930601,
-        -0.4406479836361332
+        -5.565734249306031,
+        -0.4406479836361443
       ]
     }
   },
@@ -151,26 +151,26 @@
         "match": true
       },
       "elevation_coef": {
-        "recomputed": -0.30909881975537473,
-        "archive": -0.30909881975537473,
+        "recomputed": -0.3090988197553741,
+        "archive": -0.3090988197553741,
         "abs_diff": 0.0,
         "match": true
       },
       "distance_coef": {
-        "recomputed": -0.033800729927533295,
-        "archive": -0.033800729927533295,
+        "recomputed": -0.03380072992753335,
+        "archive": -0.03380072992753335,
         "abs_diff": 0.0,
         "match": true
       },
       "r_squared": {
-        "recomputed": 0.5025678418598185,
-        "archive": 0.5025678418598185,
+        "recomputed": 0.5025678418598183,
+        "archive": 0.5025678418598183,
         "abs_diff": 0.0,
         "match": true
       },
       "morans_i": {
-        "recomputed": -0.07383550985127336,
-        "archive": -0.07383550985127336,
+        "recomputed": -0.07383550985127316,
+        "archive": -0.07383550985127316,
         "abs_diff": 0.0,
         "match": true
       },
@@ -181,17 +181,17 @@
         "match": true
       },
       "without_most_influential_coef": {
-        "recomputed": -0.26859912192867286,
-        "archive": -0.26859912192867286,
+        "recomputed": -0.26859912192867247,
+        "archive": -0.26859912192867247,
         "abs_diff": 0.0,
         "match": true
       },
-      "distance_to_center_max_abs_diff_km": 1.7763568394002505e-15
+      "distance_to_center_max_abs_diff_km": 0.0
     }
   },
   "interpretation": [
     "Association, not proof of cause: the model adjusts for distance to the city center only.",
-    "Elevation stands in for several things at once: temperature inversions in the lower city, private housing with coal and wood heating in the north, and distance from the mountains.",
+    "Possible reasons, not tested here: winter temperature inversions, wind and where emissions come from.",
     "Clarity sensors have no humidity correction, so absolute levels are indicative; station-to-station comparison is what the model uses."
   ],
   "source": "Recomputed by pipeline/regression.py from the pipeline's own station medians and SRTM elevations; checked against archive script scripts/23_station_regression.py."

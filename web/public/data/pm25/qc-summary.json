@@ -42,6 +42,11 @@
       "reason": "inconsistent with network (Spearman rho vs network median 0.085 < 0.2)"
     },
     {
+      "station_id": "2812691",
+      "name": "169 School",
+      "reason": "frequent implausible spikes (P95/median >= 4), left out by hand in archive step 04"
+    },
+    {
       "station_id": "2812831",
       "name": "Road, Almaty Industrial Zone",
       "reason": "dead sensor (SD ~ 0)"
@@ -59,7 +64,7 @@
       },
       "kruskal_wallis_zone": {
         "H": 15.350246305418707,
-        "p_value": 0.0177006993305375,
+        "p_value": 0.017700699330537504,
         "zones": 7
       },
       "station_ids": [
@@ -105,7 +110,7 @@
       },
       "kruskal_wallis_zone": {
         "H": 14.946798029556646,
-        "p_value": 0.020674567231850932,
+        "p_value": 0.020674567231850943,
         "zones": 7
       },
       "station_ids": [
@@ -197,7 +202,7 @@
       },
       "kruskal_wallis_zone": {
         "H": 15.350246305418707,
-        "p_value": 0.0177006993305375,
+        "p_value": 0.017700699330537504,
         "zones": 7
       },
       "station_ids": [
@@ -265,9 +270,9 @@
         "match": true
       },
       "kruskal_p": {
-        "recomputed": 0.0177006993305375,
+        "recomputed": 0.017700699330537504,
         "archive": 0.017700699330537504,
-        "abs_diff": 3.469446951953614e-18,
+        "abs_diff": 0.0,
         "match": true
       }
     },
@@ -302,9 +307,9 @@
         "match": true
       },
       "kruskal_p": {
-        "recomputed": 0.020674567231850932,
+        "recomputed": 0.020674567231850943,
         "archive": 0.020674567231850943,
-        "abs_diff": 1.0408340855860843e-17,
+        "abs_diff": 0.0,
         "match": true
       }
     },
@@ -376,9 +381,9 @@
         "match": true
       },
       "kruskal_p": {
-        "recomputed": 0.0177006993305375,
+        "recomputed": 0.017700699330537504,
         "archive": 0.017700699330537504,
-        "abs_diff": 3.469446951953614e-18,
+        "abs_diff": 0.0,
         "match": true
       }
     }
@@ -813,6 +818,6 @@
     "City boundary extends beyond the DEM (boundary bbox [76.7382775, 43.0328438, 77.1667539, 43.4036849], DEM south edge 43.0501); hillshade does not cover the southern tip of the city.",
     "Clarity relative humidity column is empty: no humidity correction possible; absolute values are indicative, station-to-station comparison is valid.",
     "Archive script 16 uses a 1500-hour threshold, not 70% (1512). This pipeline uses 1512; lowest station has 1979 valid hours, so the set is unchanged.",
-    "The sensor network had 33 stations; the final set has 29. Excluded upstream by archive step 04: Shkola-Gimnaziya 152, Ippodrom, School 186, Road, Almaty Industrial Zone."
+    "34 stations met the archive's coverage threshold; the final set has 29. Excluded by archive step 04: Shkola-Gimnaziya 152; Ippodrom; School 186; 169 School; Road, Almaty Industrial Zone."
   ]
 }

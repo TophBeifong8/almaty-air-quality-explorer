@@ -18,7 +18,7 @@
     },
     "kruskal_wallis_by_zone": {
       "H": 14.946798029556646,
-      "p_value": 0.020674567231850932,
+      "p_value": 0.020674567231850943,
       "zones": 7
     },
     "archive_agreement": {
@@ -52,13 +52,13 @@
         "match": true
       },
       "kruskal_p": {
-        "recomputed": 0.020674567231850932,
+        "recomputed": 0.020674567231850943,
         "archive": 0.020674567231850943,
-        "abs_diff": 1.0408340855860843e-17,
+        "abs_diff": 0.0,
         "match": true
       }
     },
-    "note": "Association, not causation: elevation proxies inversions, private-sector heating and distance from the mountains."
+    "note": "Association, not causation: elevation is probably linked with unmeasured factors such as inversions, wind and emission sources."
   },
   "stations": [
     {

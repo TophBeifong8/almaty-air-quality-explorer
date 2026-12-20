@@ -4,6 +4,8 @@ An interactive map of winter air pollution in Almaty, Kazakhstan. It looks at ho
 matter (PM2.5) from 29 low-cost sensor stations changes with terrain, and adds Sentinel-5P satellite
 NO2 for a city-wide seasonal view.
 
+**Live demo:** https://almaty-air-quality-explorer.gaukhartashibayeva.workers.dev
+
 **Main result:** winter 2024/25 median PM2.5 is **26.6 % lower per 100 m of elevation**
 (95 % CI −35 % to −17 %, n = 29, adjusted for distance to the city center). Spearman's
 ρ between station elevation and median PM2.5 is −0.67 (p = 6×10⁻⁵).

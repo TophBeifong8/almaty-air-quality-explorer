@@ -174,7 +174,7 @@ def run(config_path: str | Path) -> dict:
     # ---- Data findings (reported, not silently fixed) ------------------------------------
     sd = grid.std()
     upstream = pd.read_csv(inp["upstream_exclusions"], dtype={"location_id": str})
-    excluded_upstream = upstream[upstream["dead_sensor"].astype(bool) | upstream["inconsistent_with_network"].astype(bool)]
+    excluded_upstream = upstream[~upstream["location_id"].isin(station_ids)]
     findings = []
     if not boundary_in_dem:
         findings.append(f"City boundary extends beyond the DEM (boundary bbox {bb}, DEM south edge "
@@ -189,8 +189,9 @@ def run(config_path: str | Path) -> dict:
         findings.append(f"Possible dead sensors (SD < {qcfg['dead_sensor_sd']}): {low_sd.index.tolist()}")
     findings.append("Archive script 16 uses a 1500-hour threshold, not 70% (1512). This pipeline uses 1512; "
                     f"lowest station has {int(summary['n_valid_hours'].min())} valid hours, so the set is unchanged.")
-    findings.append(f"The sensor network had 33 stations; the final set has 29. Excluded upstream by "
-                    f"archive step 04: {', '.join(excluded_upstream['name'])}.")
+    findings.append(f"{len(upstream)} stations met the archive's coverage threshold; the final set has "
+                    f"{len(station_ids)}. Excluded by archive step 04: "
+                    f"{'; '.join(excluded_upstream['name'])}.")
     if validation["negative_values_quarantined"]:
         findings.append(f"{len(validation['negative_values_quarantined'])} negative PM2.5 values quarantined.")
 
@@ -211,8 +212,8 @@ def run(config_path: str | Path) -> dict:
             "spearman_elevation_vs_median_pm25": sp,
             "kruskal_wallis_by_zone": scenarios[default]["kruskal_wallis_zone"],
             "archive_agreement": comparison[default],
-            "note": "Association, not causation: elevation proxies inversions, private-sector heating "
-                    "and distance from the mountains.",
+            "note": "Association, not causation: elevation is probably linked with unmeasured factors "
+                    "such as inversions, wind and emission sources.",
         },
         "stations": [{"station_id": sid, **{k: summary.loc[sid, k] for k in summary.columns},
                       "elevation_m": float(st_idx.loc[sid, "elevation_m"]), "zone": st_idx.loc[sid, "zone"]}
@@ -224,8 +225,8 @@ def run(config_path: str | Path) -> dict:
         **reg,
         "interpretation": [
             "Association, not proof of cause: the model adjusts for distance to the city center only.",
-            "Elevation stands in for several things at once: temperature inversions in the lower city, "
-            "private housing with coal and wood heating in the north, and distance from the mountains.",
+            "Possible reasons, not tested here: winter temperature inversions, wind and where "
+            "emissions come from.",
             "Clarity sensors have no humidity correction, so absolute levels are indicative; "
             "station-to-station comparison is what the model uses.",
         ],
@@ -246,7 +247,9 @@ def run(config_path: str | Path) -> dict:
         "upstream_station_exclusions": [
             {"station_id": r.location_id, "name": r.name,
              "reason": "dead sensor (SD ~ 0)" if r.dead_sensor else
-                       f"inconsistent with network (Spearman rho vs network median {r.rho_vs_network_median:.3f} < 0.2)"}
+                       f"inconsistent with network (Spearman rho vs network median {r.rho_vs_network_median:.3f} < 0.2)"
+                       if r.inconsistent_with_network else
+                       "frequent implausible spikes (P95/median >= 4), left out by hand in archive step 04"}
             for r in excluded_upstream.itertuples()],
         "scenarios": {k: {kk: vv for kk, vv in v.items()} for k, v in scenarios.items()},
         "archive_comparison": comparison,

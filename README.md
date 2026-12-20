@@ -74,12 +74,13 @@ in `data/private/research_archive/`, the processed data can be rebuilt with:
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r pipeline/requirements.txt
-python -m pipeline.run_pipeline --config pipeline/config.yml
 python -m pipeline.satellite --config pipeline/config.yml   # needs the Earth Engine exports, see gee/README.md
+python -m pipeline.run_pipeline --config pipeline/config.yml
 python -m pytest pipeline/tests
 ```
 
-The run stops if any recomputed value differs from the archive. Results of the last run are in
+The satellite step goes first because the main step writes checksums of every output file to
+`web/public/data/manifest.json`. The run stops if any recomputed value differs from the archive. Results of the last run are in
 [docs/validation.md](docs/validation.md). Without the archive, the unit tests still run and the
 integration tests are skipped.
 
@@ -92,10 +93,10 @@ integration tests are skipped.
 - Regression: OLS on 29 stations, log(median PM2.5) ~ elevation + distance to the center, HC3
   standard errors. Leaving out the most influential station gives −23.6 % per 100 m. Residuals
   show no spatial autocorrelation (Moran's I, p = 0.20).
-- This is an association, not a causal estimate. Elevation stands in for inversion depth, household
-  heating in the lower districts and distance from the mountains. The sensors are low-cost optical
-  sensors without humidity correction, so differences between stations matter more than absolute
-  values.
+- This is an association, not a causal estimate. Elevation is probably linked with factors the
+  project does not measure, such as inversion depth, wind and where emissions come from. The
+  sensors are low-cost optical sensors without humidity correction, so differences between
+  stations matter more than absolute values.
 
 ## Data sources
 

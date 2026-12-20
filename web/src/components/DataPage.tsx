@@ -135,9 +135,9 @@ export function DataPage({ data }: { data: AppData }) {
             <h2>Limitations</h2>
             <ul className="limits">
               <li>
-                <b>Confounding.</b> The model controls for distance to the city center only. Elevation acts as a proxy for several factors:
-                the depth of winter temperature inversions in the lower city, coal and wood heating in the private housing of the northern
-                districts, and distance from the mountains. The coefficient describes an association and is not a causal estimate.
+                <b>Confounding.</b> The model controls for distance to the city center only. Elevation is probably linked with factors that
+                were not measured here, such as the depth of winter temperature inversions, wind and the location of emission sources. The
+                coefficient describes an association and is not a causal estimate.
               </li>
               <li>
                 <b>Sensors.</b> Clarity low-cost optical sensors with no humidity correction. Absolute values are indicative and are not

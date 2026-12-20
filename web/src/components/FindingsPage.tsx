@@ -75,8 +75,8 @@ export function FindingsPage({ data, result, isFullWinter, selectedId, onSelect,
         {finding && e && (
           <aside className="paper-notes">
             <p>
-              <b>What this does not show.</b> Elevation stands in for several things at once: wind, temperature inversions, traffic and home
-              heating. The model describes an association, not a cause.
+              <b>What this does not show.</b> Why the air is cleaner higher up. Possible factors include winter temperature inversions,
+              wind and where emissions come from; this analysis cannot tell them apart. It shows an association, not a cause.
             </p>
             <p>
               <b>The effect compounds.</b> 200 m higher corresponds to about {fixed(multiplierOver(e.multiplier, 2), 2)} times the level (

@@ -30,6 +30,8 @@ a pixel, not the concentration at street level, so it is not compared directly w
    This needs `web/public/data/boundary.geojson`, which is already in the repository. The step
    checks the grid, CRS, units and empty pixels, computes the area-weighted city mean and
    coverage, and writes the PNGs and `web/public/data/satellite/index.json` for the web map.
+   Then run `python -m pipeline.run_pipeline --config pipeline/config.yml` so that
+   `web/public/data/manifest.json` gets the new checksums.
 
 ## Method notes
 

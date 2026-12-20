@@ -18,7 +18,7 @@ inputs:  # paths inside the archive root
   boundary: data/geographic/almaty.geo.json
   dem_zip: data/geographic/appRasterSelectAPIService17921236917631944996768.tif.zip
   reference_scenarios: outputs/qc_coverage_sensitivity/scenario_statistics.csv
-  upstream_exclusions: outputs/04_clarity_network_consistency.csv  # why 33 -> 29 stations (archive step 04)
+  upstream_exclusions: outputs/04_clarity_network_consistency.csv  # why 34 -> 29 stations (archive step 04)
   regression_reference: outputs/23_station_regression_data.csv     # model table written by archive step 23
 
 period:  # UTC, half-open [start, end)

@@ -33,7 +33,11 @@ export interface SatelliteIndex {
   quantity: string;
   caveats: string[];
   method: Record<string, string | number>;
-  grid: { pixel_deg: number; approx_pixel_m: number };
+  grid: {
+    pixel_deg: number;
+    approx_pixel_m: number;
+    bounds_lonlat?: { west: number; south: number; east: number; north: number };
+  };
   display: {
     extent: { xmin: number; ymin: number; xmax: number; ymax: number };
     range_umol_m2: [number, number];
@@ -91,9 +95,17 @@ export function periodById(index: SatelliteIndex, id: string | null): SatelliteP
   return index.periods.find((p) => p.id === id) ?? null;
 }
 
-/** Ground size of one satellite pixel, e.g. "1.1 km". */
+/**
+ * Ground size of one satellite pixel, west-east by south-north, e.g. "0.8 × 1.1 km".
+ * A degree of longitude shrinks with the cosine of latitude, so the pixel is narrower than it is tall.
+ */
 export function pixelSizeKm(index: SatelliteIndex): string {
-  return `${(index.grid.approx_pixel_m / 1000).toFixed(1)} km`;
+  const { approx_pixel_m: northSouthM, bounds_lonlat: b } = index.grid;
+  const northSouth = (northSouthM / 1000).toFixed(1);
+  if (!b) return `${northSouth} km`;
+  const midLat = ((b.south + b.north) / 2) * (Math.PI / 180);
+  const westEast = ((northSouthM * Math.cos(midLat)) / 1000).toFixed(1);
+  return `${westEast} × ${northSouth} km`;
 }
 
 /** CSS gradient for the legend bar, matching the linear ramp used for the PNGs. */

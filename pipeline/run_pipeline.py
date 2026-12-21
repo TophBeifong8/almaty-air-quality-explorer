@@ -32,8 +32,10 @@ SOURCES = [
      "license_status": "the raw CSV is not redistributed here; link to Kaggle instead"},
     {"id": "srtm", "name": "NASA SRTM GL1 (1 arc-second, about 30 m) DEM",
      "obtained_via": "OpenTopography, SRTM GL1 GeoTIFF (archive data/geographic/*.tif.zip)",
-     "links": ["https://doi.org/10.5069/G9445JDF", "https://portal.opentopography.org/"],
-     "license": "NASA SRTM (2013), distributed by OpenTopography; public domain",
+     "links": ["https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003", "https://doi.org/10.5069/G9445JDF",
+               "https://portal.opentopography.org/"],
+     "license": "SRTM GL1 is distributed without reuse restrictions by NASA LP DAAC; "
+                "acknowledgement and citation are provided.",
      "license_status": "cite NASA SRTM and OpenTopography"},
     {"id": "osm_boundary", "name": "Almaty city boundary, OSM relation 2465058",
      "obtained_via": "archive data/geographic/almaty.geo.json",
@@ -183,7 +185,8 @@ def run(config_path: str | Path) -> dict:
         findings.append(f"{len(stations) - len(inside)} stations lie outside the city boundary.")
     if "relativehumidity" in hourly and hourly["relativehumidity"].isna().all():
         findings.append("Clarity relative humidity column is empty: no humidity correction possible; "
-                        "absolute values are indicative, station-to-station comparison is valid.")
+                        "absolute values are indicative. Station-to-station differences are used as indicative "
+                        "spatial patterns, but they may still be affected by humidity and sensor-specific bias.")
     low_sd = sd[sd < qcfg["dead_sensor_sd"]]
     if len(low_sd):
         findings.append(f"Possible dead sensors (SD < {qcfg['dead_sensor_sd']}): {low_sd.index.tolist()}")
@@ -227,8 +230,9 @@ def run(config_path: str | Path) -> dict:
             "Association, not proof of cause: the model adjusts for distance to the city center only.",
             "Possible reasons, not tested here: winter temperature inversions, wind and where "
             "emissions come from.",
-            "Clarity sensors have no humidity correction, so absolute levels are indicative; "
-            "station-to-station comparison is what the model uses.",
+            "Clarity sensors have no humidity correction, so absolute levels are indicative. "
+            "Station-to-station differences are used as indicative spatial patterns, but they may still "
+            "be affected by humidity and sensor-specific bias.",
         ],
         "source": "Recomputed by pipeline/regression.py from the pipeline's own station medians and SRTM "
                   "elevations; checked against archive script scripts/23_station_regression.py.",
@@ -285,8 +289,7 @@ def run(config_path: str | Path) -> dict:
         "pipeline": {"config": Path(cfg["_config_path"]).relative_to(root).as_posix(),
                      "git_commit": _git_commit(root), "python": platform.python_version(),
                      "packages": {p: version(p) for p in ["numpy", "pandas", "scipy", "rasterio", "shapely", "Pillow"]}},
-        "availability": {"satellite_no2": "not yet produced (needs Google Earth Engine pipeline)",
-                         "terrain_3d": "not yet produced"},
+        "availability": availability(web),
     }
     ex.write_json(web / "manifest.json", manifest)
     write_validation_md(root / cfg["output"]["docs_dir"] / "validation.md", manifest, comparison,
@@ -297,6 +300,14 @@ def run(config_path: str | Path) -> dict:
     return {"manifest": manifest, "scenarios": scenarios, "comparison": comparison, "findings": findings,
             "summary": summary, "elevations": elev, "final_match": final_match, "default": default,
             "regression": reg}
+
+
+def availability(web: Path) -> dict:
+    """Products made by the separate satellite and elevation-grid steps, as found in the web folder."""
+    def status(path: Path, step: str) -> str:
+        return "available" if path.is_file() else f"not produced (run {step} first)"
+    return {"satellite_no2": status(web / "satellite" / "index.json", "pipeline/satellite.py"),
+            "terrain_3d": status(web / "terrain" / "elevation-3857.json", "pipeline/export_elevation_grid.py")}
 
 
 def compare_regression(reg: dict, table: pd.DataFrame, archive_csv: Path, tol: float, failures: list) -> dict:

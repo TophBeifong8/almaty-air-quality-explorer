@@ -35,7 +35,7 @@ export function SatelliteLegend({ index, coverage }: { index: SatelliteIndex; co
         </li>
       </ul>
       <p className="legend-note">
-        Same scale for both seasons. Clipped to the city boundary, pixels about {pixelSizeKm(index)}.
+        Same scale for both seasons. Clipped to the city boundary, pixels approximately {pixelSizeKm(index)}.
       </p>
     </div>
   );

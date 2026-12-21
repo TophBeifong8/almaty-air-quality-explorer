@@ -35,7 +35,7 @@ OLS: log(station median PM2.5) ~ elevation (per 100 m) + distance to city center
 ## Findings
 
 - City boundary extends beyond the DEM (boundary bbox [76.7382775, 43.0328438, 77.1667539, 43.4036849], DEM south edge 43.0501); hillshade does not cover the southern tip of the city.
-- Clarity relative humidity column is empty: no humidity correction possible; absolute values are indicative, station-to-station comparison is valid.
+- Clarity relative humidity column is empty: no humidity correction possible; absolute values are indicative. Station-to-station differences are used as indicative spatial patterns, but they may still be affected by humidity and sensor-specific bias.
 - Archive script 16 uses a 1500-hour threshold, not 70% (1512). This pipeline uses 1512; lowest station has 1979 valid hours, so the set is unchanged.
 - 34 stations met the archive's coverage threshold; the final set has 29. Excluded by archive step 04: Shkola-Gimnaziya 152; Ippodrom; School 186; 169 School; Road, Almaty Industrial Zone.
 

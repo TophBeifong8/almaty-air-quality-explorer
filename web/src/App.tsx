@@ -177,7 +177,7 @@ function Explorer({ data, tab, onTabChange }: { data: AppData; tab: Tab; onTabCh
       <div className="explorer" aria-hidden={tab !== 'map'}>
         <aside className="side" aria-label="Map settings and station data">
           <div className="side-intro">
-            <h1>Winter PM₂.₅ at {data.stations.length} street sensors</h1>
+            <h1>Winter PM₂.₅ at {data.stations.length} low-cost sensor stations</h1>
             <p className="lede">
               Median of hourly readings for the chosen period. The highest values sit in the low north of the city, the lowest on the slopes
               toward the mountains.
@@ -317,7 +317,7 @@ function Explorer({ data, tab, onTabChange }: { data: AppData; tab: Tab; onTabCh
             onBasemapFailed={() => setBasemapId('local')}
           />
           <p className="map-caption">
-            <b>Fig. 1</b>
+            <b>Fig. 1</b>{' '}
             {satelliteView && no2Period
               ? `Tropospheric NO₂ column, Sentinel-5P, ${no2Period.label.toLowerCase()}, µmol/m². PM₂.₅ stations shown as locations.`
               : `Median PM₂.₅ by station, ${periodText}, µg/m³. Sensors: Clarity network (Kaggle). Relief: NASA SRTM GL1 via OpenTopography.`}

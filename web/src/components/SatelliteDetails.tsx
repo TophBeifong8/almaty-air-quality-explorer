@@ -25,7 +25,8 @@ export function SatelliteDetails({ index, period }: { index: SatelliteIndex; per
         <dd>{(s.coverage_fraction * 100).toFixed(0)} %</dd>
         <dt>Pixel size</dt>
         <dd>
-          {index.grid.pixel_deg}° (about {pixelSizeKm(index)}), not resampled, clipped to the city boundary
+          {index.grid.pixel_deg}°, approximately {pixelSizeKm(index)} at Almaty’s latitude. Reprojected for display using
+          nearest-neighbour; no smoothing or interpolation was applied. Clipped to the city boundary.
         </dd>
         <dt>Composite</dt>
         <dd>Mean of all satellite passes; catalog quality filter only; negative values kept</dd>

@@ -53,8 +53,8 @@ export function DataPage({ data }: { data: AppData }) {
               </li>
               <li>
                 <span className="source-kind">Terrain</span>
-                <Ext href="https://doi.org/10.5069/G9445JDF">NASA SRTM GL1, 30 m</Ext>, distributed by{' '}
-                <Ext href="https://portal.opentopography.org/">OpenTopography</Ext>.
+                <Ext href="https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003">NASA SRTM GL1 v3, 30 m</Ext> (NASA LP DAAC), downloaded
+                from <Ext href="https://doi.org/10.5069/G9445JDF">OpenTopography</Ext>. Distributed without reuse restrictions.
               </li>
               {sat && (
                 <li>
@@ -84,6 +84,12 @@ export function DataPage({ data }: { data: AppData }) {
           <section className="doc-section">
             <h2>Method</h2>
             <dl className="method-list">
+              <dt>Station selection</dt>
+              <dd>
+                36 Clarity stations reported data in winter 2024/25 and 34 had at least 1,500 valid hours. Five of them were left out: three
+                did not follow the rest of the network (Spearman ρ with the network median below 0.2), one repeated the same value all
+                winter, and one (169 School) had frequent implausible spikes. The remaining 29 stations are used everywhere in this app.
+              </dd>
               <dt>Ground PM₂.₅</dt>
               <dd>
                 Hourly values, {time.hours.toLocaleString('en')} hours. Each station is summarized by the median of its valid hours, and
@@ -116,7 +122,8 @@ export function DataPage({ data }: { data: AppData }) {
                 <>
                   <dt>Satellite NO₂</dt>
                   <dd>
-                    {String(sat.method.composite)} Pixel {sat.grid.pixel_deg}° (about {pixelSizeKm(sat)}), shown without smoothing, one
+                    {String(sat.method.composite)} Pixel size {sat.grid.pixel_deg}°, approximately {pixelSizeKm(sat)} at
+                    Almaty’s latitude. Reprojected for display using nearest-neighbour, with no smoothing or interpolation. One
                     color scale for every season ({sat.display.range_umol_m2[0]}–{sat.display.range_umol_m2[1]} µmol/m²). Valid observations
                     per pixel:{' '}
                     {sat.periods
@@ -141,12 +148,17 @@ export function DataPage({ data }: { data: AppData }) {
               </li>
               <li>
                 <b>Sensors.</b> Clarity low-cost optical sensors with no humidity correction. Absolute values are indicative and are not
-                compared with air quality standards; the analysis uses differences between stations.
+                compared with air quality standards. Station-to-station differences are used as indicative spatial patterns, but they
+                may still be affected by humidity and sensor-specific bias.
+              </li>
+              <li>
+                <b>Reproducibility.</b> The first preprocessing of the Kaggle file (station selection and cleaned hourly tables) was done
+                outside the repository of this app, so the analysis cannot yet be repeated end to end from the raw file alone.
               </li>
               {sat && (
                 <li>
                   <b>Satellite NO₂.</b> Sentinel-5P measures the tropospheric column density, not the surface concentration, so it is not
-                  directly comparable with ground PM₂.₅. Pixels are about {pixelSizeKm(sat)} wide, and pixels on the city boundary include
+                  directly comparable with ground PM₂.₅. Pixels are approximately {pixelSizeKm(sat)}, and pixels on the city boundary include
                   areas outside it.
                 </li>
               )}

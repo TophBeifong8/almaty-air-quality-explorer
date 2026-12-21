@@ -35,7 +35,7 @@ export function FindingsPage({ data, result, isFullWinter, selectedId, onSelect,
         <div className="paper-main">
           <h1>Higher up the slope, the winter air was cleaner</h1>
           <p className="paper-lede">
-            Across {data.stations.length} street sensors in Almaty, stations higher on the slope recorded lower PM₂.₅ in winter 2024/25.
+            Across {data.stations.length} low-cost sensor stations in Almaty, stations higher on the slope recorded lower PM₂.₅ in winter 2024/25.
             {e && (
               <>
                 {' '}
@@ -65,7 +65,7 @@ export function FindingsPage({ data, result, isFullWinter, selectedId, onSelect,
           <figure className="paper-figure">
             <ScatterChart stations={data.stations} result={result} selectedId={selectedId} onSelect={onSelect} />
             <figcaption>
-              <b>Fig. 2</b>Station median PM₂.₅ (µg/m³) against SRTM elevation (m),{' '}
+              <b>Fig. 2</b> Station median PM₂.₅ (µg/m³) against SRTM elevation (m),{' '}
               {isFullWinter ? 'full winter' : 'period chosen on the map'}. Click a point to select the station.
             </figcaption>
           </figure>
@@ -90,8 +90,8 @@ export function FindingsPage({ data, result, isFullWinter, selectedId, onSelect,
             </p>
             <p>
               <b>Method.</b> OLS on the log of the station median with elevation and distance to the center, HC3 standard errors, full
-              winter and default quality control. Moran’s I of the residuals {fixed(finding.moran.I, 2)}, p ={' '}
-              {fixed(finding.moran.pValue, 2)}.
+              winter and default quality control. No statistically significant residual spatial autocorrelation was detected with this test
+              (Moran’s I = {fixed(finding.moran.I, 2)}, p = {fixed(finding.moran.pValue, 2)}).
             </p>
           </aside>
         )}

@@ -11,6 +11,7 @@ from scipy import stats as sps
 
 from pipeline import export_web as ex
 from pipeline import ingest, qc, regression, spatial, statistics, terrain
+from pipeline.run_pipeline import availability
 from pipeline.ingest import DataError, Period
 
 P = Period(pd.Timestamp("2024-12-01T00:00Z"), pd.Timestamp("2024-12-02T00:00Z"))
@@ -261,3 +262,15 @@ def test_morans_i_detects_clustered_values_and_is_reproducible():
     first = regression.morans_i(clustered, lat, lon, permutations=999)
     assert first["I"] > 0.5 and first["p_value"] < 0.01
     assert regression.morans_i(clustered, lat, lon, permutations=999) == first
+
+
+def test_availability_follows_the_files_in_the_web_folder(tmp_path):
+    assert availability(tmp_path) == {
+        "satellite_no2": "not produced (run pipeline/satellite.py first)",
+        "terrain_3d": "not produced (run pipeline/export_elevation_grid.py first)",
+    }
+    (tmp_path / "satellite").mkdir()
+    (tmp_path / "satellite" / "index.json").write_text("{}")
+    (tmp_path / "terrain").mkdir()
+    (tmp_path / "terrain" / "elevation-3857.json").write_text("{}")
+    assert availability(tmp_path) == {"satellite_no2": "available", "terrain_3d": "available"}

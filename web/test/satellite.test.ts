@@ -15,7 +15,7 @@ function index(overrides: Record<string, unknown> = {}) {
       coverage_palette: ['#deebf7', '#08519c'],
       coverage_range: [1, 50],
     },
-    grid: { pixel_deg: 0.01, approx_pixel_m: 1113.2 },
+    grid: { pixel_deg: 0.01, approx_pixel_m: 1113.2, bounds_lonlat: { west: 76.68, south: 42.98, east: 77.22, north: 43.46 } },
     periods: [
       { id: 'winter_x', label: 'Winter', study_area: { area_weighted_mean_umol_m2: 50, coverage_fraction: 1 } },
       { id: 'summer_x', label: 'Summer', study_area: { area_weighted_mean_umol_m2: 20, coverage_fraction: 0.9 } },
@@ -31,7 +31,8 @@ describe('parseSatelliteIndex', () => {
     expect(parsed.caveats).toEqual([]);
     expect(periodById(parsed, 'summer_x')?.label).toBe('Summer');
     expect(periodById(parsed, null)).toBeNull();
-    expect(pixelSizeKm(parsed)).toBe('1.1 km');
+    expect(pixelSizeKm(parsed)).toBe('0.8 × 1.1 km');
+    expect(pixelSizeKm({ ...parsed, grid: { pixel_deg: 0.01, approx_pixel_m: 1113.2 } })).toBe('1.1 km');
   });
 
   it('needs the grid description for the pixel size', () => {

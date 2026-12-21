@@ -44,6 +44,8 @@ calcite-icon { flex: none; }
 .tab { padding: 0 0 14px; color: var(--ink-2); text-decoration: none; border-bottom: 1.5px solid transparent; margin-bottom: -1px; white-space: nowrap; }
 .tab:hover { color: var(--ink); }
 .tab.active { color: var(--ink); border-bottom-color: var(--ink); }
+.repo-link { display: flex; align-items: flex-start; padding: 0 0 14px; color: var(--ink-2); }
+.repo-link:hover { color: var(--ink); }
 
 .stage { position: relative; flex: 1; min-height: 0; }
 .explorer { position: absolute; inset: 0; display: grid; grid-template-columns: var(--side-width) minmax(0, 1fr); }
@@ -194,6 +196,7 @@ arcgis-scale-bar { padding: 2px 6px 3px; background: rgba(255, 255, 255, 0.92); 
   .brand { font-size: 21px; white-space: normal; }
   .tabs { margin-left: 0; width: 100%; gap: 22px; overflow-x: auto; }
   .tab { padding: 10px 0 12px; }
+  .repo-link { padding: 10px 0 12px; margin-left: auto; }
   .stage { flex: none; }
   .explorer { position: static; display: flex; flex-direction: column-reverse; }
   .map-area { height: 64vh; min-height: 380px; }

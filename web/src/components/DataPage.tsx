@@ -151,10 +151,6 @@ export function DataPage({ data }: { data: AppData }) {
                 compared with air quality standards. Station-to-station differences are used as indicative spatial patterns, but they
                 may still be affected by humidity and sensor-specific bias.
               </li>
-              <li>
-                <b>Reproducibility.</b> The first preprocessing of the Kaggle file (station selection and cleaned hourly tables) was done
-                outside the repository of this app, so the analysis cannot yet be repeated end to end from the raw file alone.
-              </li>
               {sat && (
                 <li>
                   <b>Satellite NO₂.</b> Sentinel-5P measures the tropospheric column density, not the surface concentration, so it is not

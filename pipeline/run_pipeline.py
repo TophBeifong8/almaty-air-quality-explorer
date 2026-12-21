@@ -184,9 +184,11 @@ def run(config_path: str | Path) -> dict:
     if len(inside) != len(stations):
         findings.append(f"{len(stations) - len(inside)} stations lie outside the city boundary.")
     if "relativehumidity" in hourly and hourly["relativehumidity"].isna().all():
-        findings.append("Clarity relative humidity column is empty: no humidity correction possible; "
-                        "absolute values are indicative. Station-to-station differences are used as indicative "
-                        "spatial patterns, but they may still be affected by humidity and sensor-specific bias.")
+        findings.append("The relative humidity column in the downloaded dataset is empty, so no additional "
+                        "humidity correction was applied in this project. The source file does not document "
+                        "which Clarity calibration product was exported, so absolute concentrations are treated "
+                        "as indicative. Station-to-station differences are used as indicative spatial patterns, "
+                        "but they may still be affected by humidity and sensor-specific bias.")
     low_sd = sd[sd < qcfg["dead_sensor_sd"]]
     if len(low_sd):
         findings.append(f"Possible dead sensors (SD < {qcfg['dead_sensor_sd']}): {low_sd.index.tolist()}")
@@ -230,9 +232,11 @@ def run(config_path: str | Path) -> dict:
             "Association, not proof of cause: the model adjusts for distance to the city center only.",
             "Possible reasons, not tested here: winter temperature inversions, wind and where "
             "emissions come from.",
-            "Clarity sensors have no humidity correction, so absolute levels are indicative. "
-            "Station-to-station differences are used as indicative spatial patterns, but they may still "
-            "be affected by humidity and sensor-specific bias.",
+            "Relative humidity data were not available in the downloaded dataset, so no additional "
+            "humidity correction was applied in this project. The source file does not document which "
+            "Clarity calibration product was exported, so absolute concentrations are treated as "
+            "indicative. Station-to-station differences are used as indicative spatial patterns, but they "
+            "may still be affected by humidity and sensor-specific bias.",
         ],
         "source": "Recomputed by pipeline/regression.py from the pipeline's own station medians and SRTM "
                   "elevations; checked against archive script scripts/23_station_regression.py.",

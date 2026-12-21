@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import type { AppData } from '../data/types';
 import { COVERAGE_LABEL } from '../lib/aggregate';
 import { ciText, formatPercent } from '../data/findings';
-import { pixelSizeKm } from '../data/satellite';
+import { pixelSizeKm, TROPOMI_FOOTPRINT_KM } from '../data/satellite';
 import { webMercatorToLat } from '../map/geo';
 import { AUTHOR } from '../about';
 import { PageFooter } from './PageFooter';
@@ -122,8 +122,9 @@ export function DataPage({ data }: { data: AppData }) {
                 <>
                   <dt>Satellite NO₂</dt>
                   <dd>
-                    {String(sat.method.composite)} Pixel size {sat.grid.pixel_deg}°, approximately {pixelSizeKm(sat)} at
-                    Almaty’s latitude. Reprojected for display using nearest-neighbour, with no smoothing or interpolation. One
+                    {String(sat.method.composite)} The Earth Engine L3 product is gridded at {sat.grid.pixel_deg}° (approximately{' '}
+                    {pixelSizeKm(sat)} at Almaty’s latitude). This is the grid spacing, not the true sensor resolution; the
+                    underlying TROPOMI measurement footprint is approximately {TROPOMI_FOOTPRINT_KM} at nadir. Reprojected for display using nearest-neighbour, with no smoothing or interpolation. One
                     color scale for every season ({sat.display.range_umol_m2[0]}–{sat.display.range_umol_m2[1]} µmol/m²). Valid observations
                     per pixel:{' '}
                     {sat.periods
@@ -147,14 +148,17 @@ export function DataPage({ data }: { data: AppData }) {
                 coefficient describes an association and is not a causal estimate.
               </li>
               <li>
-                <b>Sensors.</b> Clarity low-cost optical sensors with no humidity correction. Absolute values are indicative and are not
-                compared with air quality standards. Station-to-station differences are used as indicative spatial patterns, but they
+                <b>Sensors.</b> Clarity low-cost optical sensors. Relative humidity data were not available in the downloaded dataset, so
+                no additional humidity correction was applied in this project. The source file does not document which Clarity
+                calibration product was exported, so absolute concentrations are treated as indicative and are not compared with
+                air quality standards. Station-to-station differences are used as indicative spatial patterns, but they
                 may still be affected by humidity and sensor-specific bias.
               </li>
               {sat && (
                 <li>
                   <b>Satellite NO₂.</b> Sentinel-5P measures the tropospheric column density, not the surface concentration, so it is not
-                  directly comparable with ground PM₂.₅. Pixels are approximately {pixelSizeKm(sat)}, and pixels on the city boundary include
+                  directly comparable with ground PM₂.₅. Grid cells are approximately {pixelSizeKm(sat)}, but each satellite measurement covers
+                  about {TROPOMI_FOOTPRINT_KM}, so the map shows less detail than the grid suggests. Cells on the city boundary include
                   areas outside it.
                 </li>
               )}

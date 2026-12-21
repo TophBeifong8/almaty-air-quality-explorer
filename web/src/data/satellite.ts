@@ -96,8 +96,14 @@ export function periodById(index: SatelliteIndex, id: string | null): SatelliteP
 }
 
 /**
- * Ground size of one satellite pixel, west-east by south-north, e.g. "0.8 × 1.1 km".
- * A degree of longitude shrinks with the cosine of latitude, so the pixel is narrower than it is tall.
+ * TROPOMI ground footprint at nadir since August 2019. The L3 grid is much finer than this,
+ * so the grid cell size alone overstates how much detail the NO2 layer has.
+ */
+export const TROPOMI_FOOTPRINT_KM = '3.5 × 5.5 km';
+
+/**
+ * Ground size of one L3 grid cell, west-east by south-north, e.g. "0.8 × 1.1 km".
+ * A degree of longitude shrinks with the cosine of latitude, so the cell is narrower than it is tall.
  */
 export function pixelSizeKm(index: SatelliteIndex): string {
   const { approx_pixel_m: northSouthM, bounds_lonlat: b } = index.grid;

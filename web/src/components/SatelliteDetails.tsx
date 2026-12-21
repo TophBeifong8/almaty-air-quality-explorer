@@ -1,4 +1,4 @@
-import { pixelSizeKm, type SatelliteIndex, type SatellitePeriod } from '../data/satellite';
+import { pixelSizeKm, TROPOMI_FOOTPRINT_KM, type SatelliteIndex, type SatellitePeriod } from '../data/satellite';
 
 const day = (iso: string) => iso.slice(0, 10);
 const lastDay = (isoExclusive: string) => new Date(Date.parse(isoExclusive) - 86_400_000).toISOString().slice(0, 10);
@@ -25,7 +25,9 @@ export function SatelliteDetails({ index, period }: { index: SatelliteIndex; per
         <dd>{(s.coverage_fraction * 100).toFixed(0)} %</dd>
         <dt>Pixel size</dt>
         <dd>
-          {index.grid.pixel_deg}°, approximately {pixelSizeKm(index)} at Almaty’s latitude. Reprojected for display using
+          Earth Engine L3 grid of {index.grid.pixel_deg}°, approximately {pixelSizeKm(index)} at Almaty’s latitude. This
+          is the grid spacing, not the true sensor resolution: the TROPOMI footprint is about {TROPOMI_FOOTPRINT_KM} at
+          nadir. Reprojected for display using
           nearest-neighbour; no smoothing or interpolation was applied. Clipped to the city boundary.
         </dd>
         <dt>Composite</dt>

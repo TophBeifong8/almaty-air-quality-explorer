@@ -3,7 +3,8 @@
 // Paste into the Earth Engine Code Editor (https://code.earthengine.google.com), press Run,
 // then start the three export tasks in the Tasks tab. Step-by-step guide: gee/README.md.
 //
-// Output, one GeoTIFF per period on the native L3 grid (EPSG:4326, 0.01 deg ~ 1113 m):
+// Output, one GeoTIFF per period on the Earth Engine L3 grid (EPSG:4326, 0.01 deg ~ 1113 m;
+// grid spacing only, the TROPOMI footprint is about 3.5 x 5.5 km at nadir):
 //   band 1  no2_mean   mean tropospheric NO2 column of all images in the period, mol/m^2
 //   band 2  obs_count  number of images with a valid retrieval in that pixel
 // plus one CSV with the image counts and grid parameters for both periods.

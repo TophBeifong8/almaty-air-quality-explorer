@@ -9,7 +9,9 @@ together with the number of valid observations per pixel, and exports the result
 | Summer 2024 | 2024-06-01 to 2024-09-01, for comparison |
 
 Source: `COPERNICUS/S5P/OFFL/L3_NO2`, band `tropospheric_NO2_column_number_density`, mol/m²,
-native grid 0.01° (approximately 0.8 × 1.1 km at Almaty’s latitude). This is the amount of NO2 in the whole tropospheric column above
+Earth Engine L3 grid 0.01° (approximately 0.8 × 1.1 km at Almaty’s latitude). This is the grid
+spacing, not the true sensor resolution: the underlying TROPOMI measurement footprint is
+approximately 3.5 × 5.5 km at nadir. The value is the amount of NO2 in the whole tropospheric column above
 a pixel, not the concentration at street level, so it is not compared directly with PM2.5.
 
 ## Running it

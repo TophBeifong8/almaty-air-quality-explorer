@@ -103,9 +103,11 @@ integration tests are skipped.
   (Moran's I = −0.07, p = 0.20).
 - This is an association, not a causal estimate. Elevation is probably linked with factors the
   project does not measure, such as inversion depth, wind and where emissions come from. The
-  sensors are low-cost optical sensors without humidity correction, so absolute values are only
-  indicative. Station-to-station differences are used as indicative spatial patterns, but they may
-  still be affected by humidity and sensor-specific bias.
+  sensors are low-cost optical sensors. Relative humidity data were not available in the downloaded
+  dataset, so no additional humidity correction was applied in this project, and the source file
+  does not document which Clarity calibration product was exported. Absolute concentrations are
+  therefore treated as indicative. Station-to-station differences are used as indicative spatial
+  patterns, but they may still be affected by humidity and sensor-specific bias.
 
 ## Data sources
 

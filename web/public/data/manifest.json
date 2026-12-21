@@ -23,8 +23,8 @@
     },
     {
       "path": "findings/elevation-regression.json",
-      "bytes": 5853,
-      "sha256": "4ed6088c912d34ef9070fae5b12972ea1b689fe1030c872600609f07cf8ea10c"
+      "bytes": 6044,
+      "sha256": "1204ebf8846792cca8ea97a7f3161afada183456a6fd50c030fa9c127b0d3baa"
     },
     {
       "path": "pm25/baseline-summary.json",
@@ -38,8 +38,8 @@
     },
     {
       "path": "pm25/qc-summary.json",
-      "bytes": 20443,
-      "sha256": "e93457b4734e75a4f82180c92b84b054f5d981e1ceb38910b75cc30d37d5829d"
+      "bytes": 20602,
+      "sha256": "e90c8f27e39e2735d8fdc56c952ef5f7b1d4805f03b0aab0194f83b05c455092"
     },
     {
       "path": "satellite/index.json",

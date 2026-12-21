@@ -1,4 +1,4 @@
-import { cssGradient, pixelSizeKm, type SatelliteIndex } from '../data/satellite';
+import { cssGradient, pixelSizeKm, TROPOMI_FOOTPRINT_KM, type SatelliteIndex } from '../data/satellite';
 
 const fmt = (x: number) => x.toLocaleString('en-US', { maximumFractionDigits: 0 });
 
@@ -35,7 +35,8 @@ export function SatelliteLegend({ index, coverage }: { index: SatelliteIndex; co
         </li>
       </ul>
       <p className="legend-note">
-        Same scale for both seasons. Clipped to the city boundary, pixels approximately {pixelSizeKm(index)}.
+        Same scale for both seasons. Clipped to the city boundary. Grid cells approximately {pixelSizeKm(index)}; the
+        satellite footprint is coarser, about {TROPOMI_FOOTPRINT_KM}.
       </p>
     </div>
   );

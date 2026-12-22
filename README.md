@@ -33,9 +33,9 @@ NO2 for a city-wide seasonal view.
 |---|---|
 | `web/` | The web app: React, TypeScript, Vite, ArcGIS Maps SDK, Chart.js |
 | `web/public/data/` | Processed data the app reads (station medians and hourly series, hillshade, elevation grid, NO2 rasters) |
-| `pipeline/` | Python pipeline that builds `web/public/data/` and checks every number against the original analysis |
+| `pipeline/` | Python pipeline that builds `web/public/data/` and checks the PM2.5 results against the original analysis |
 | `gee/` | Google Earth Engine script for the Sentinel-5P NO2 export |
-| `docs/` | Validation report written by the pipeline, screenshots |
+| `docs/` | Station selection table, validation report written by the pipeline, screenshots |
 
 ## Running the web app
 
